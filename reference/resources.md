@@ -1,8 +1,13 @@
 # 资源清单
 
-## 一、本地材料（23 段，183–282 秒）
+## 一、本地材料（31 段，183–282 秒）
 
-> 材料全部只在本机 `materials/`，不会上传 GitHub。前 15 段难度 B1–C1，后 8 段（16–23）为新增 C1 进阶材料，主题更贴近雅思 Part 3/4 的抽象讨论。每段文字稿均含中文对照与生词音标表。
+> 材料全部只在本机 `materials/`，不会上传 GitHub。按难度分三档：
+> - **01–15**：B1–C1 基础材料
+> - **16–23**：C1 进阶材料，主题更贴近雅思 Part 3/4 的抽象讨论
+> - **24–31**：B1 过渡材料，双人生活对话，语速与句式更平缓，适合觉得 C1 偏难时先练
+>
+> 每段文字稿均含中文对照与生词音标表。
 
 来源：ELLLO（English Listening Lesson Library Online）。每段含：
 - 音频：`materials/audio/NN_Sx.mp3`（64 kbps 单声道，便于仓库存放）
@@ -35,6 +40,14 @@
 | 21 | Road Regulations | 199s | C1 | S2 观点讨论 | 社会/交通法规 | `21_S2` |
 | 22 | Economy and Life | 196s | C1 | S4 访谈 | 经济/生活 | `22_S4` |
 | 23 | Life on the Road | 183s | C1 | S2 访谈 | 生活方式 | `23_S2` |
+| 24 | Musical Talents | 201s | B1 | S3 兴趣对话 | 音乐/乐器 | `24_S3` |
+| 25 | Travel in Southeast Asia | 208s | B1 | S2 访谈 | 东南亚/远程工作 | `25_S2` |
+| 26 | A Car Accident | 214s | B1 | S1 叙事对话 | 事故/就医 | `26_S1` |
+| 27 | Going Local | 234s | B1 | S2 文化对话 | 跨文化生活 | `27_S2` |
+| 28 | Dream Time | 237s | B1 | S4 话题对话 | 心理/梦境 | `28_S4` |
+| 29 | Sleeping Patterns | 238s | B1 | S4 健康对话 | 睡眠习惯 | `29_S4` |
+| 30 | Tips for Sri Lanka | 239s | B1 | S2 景点介绍 | 斯里兰卡/佛牙节 | `30_S2` |
+| 31 | 20 Years Abroad | 248s | B1 | S3 经历访谈 | 海外生活 | `31_S3` |
 
 **场景映射依据**：S1 = 日常生活服务对话；S2 = 社会场景独白；S3 = 教育/培训场景多方讨论；S4 = 学术话题独白。本仓库材料是按场景**近似归类**用于训练，并非真题。
 
@@ -63,6 +76,14 @@
 21. https://elllo.org/english/1151/T1172-Nathan-Regulation.html
 22. https://elllo.org/english/1151/T1156-Maria-Economy.html
 23. https://elllo.org/english/1201/1249-Todd-Life.htm
+24. https://elllo.org/english/1501/1534-Adriana-Music.htm
+25. https://elllo.org/english/1301/T1323-Dan-SEA.htm
+26. https://elllo.org/english/1301/T1322-paul-accident.htm
+27. https://elllo.org/english/1401/1438-Katie-GoingLocal.htm
+28. https://elllo.org/english/1351/T1374-SarahTodd-02-Dream.htm
+29. https://elllo.org/english/1351/T1373-SarahTodd-01-Sleep.htm
+30. https://elllo.org/english/1401/1439-Nadu-SriLanka.htm
+31. https://elllo.org/english/1401/1406-MegTodd-Travel-Thailand.htm
 
 ## 二、补充在线资源（完成 28 天后使用）
 

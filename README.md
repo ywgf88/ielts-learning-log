@@ -1,6 +1,6 @@
 # IELTS 听力 28 天学习档案
 
-一套能照着做、能打卡、能统计单词量的雅思听力自学计划。核心材料为 **23 段 3–5 分钟英语听力**（前 15 段 B1–C1，后 8 段为 C1 进阶），每段都配 **双语文字稿（.txt，含中文对照与生词音标表）**、**字幕文件（.srt）** 和 **内嵌字幕的 MKV**，按 IELTS 听力四个 Section 的场景分类。
+一套能照着做、能打卡、能统计单词量的雅思听力自学计划。核心材料为 **31 段 3–5 分钟英语听力**（01–15 为 B1–C1 基础，16–23 为 C1 进阶，24–31 为 B1 生活对话过渡），每段都配 **双语文字稿（.txt，含中文对照与生词音标表）**、**字幕文件（.srt）** 和 **内嵌字幕的 MKV**，按 IELTS 听力四个 Section 的场景分类。
 
 > **本地学习，GitHub 存记录**：音频、字幕、双语稿等学习材料只保存在本机 `materials/`（已加入 `.gitignore`，不上传）；本仓库只放计划、打卡、单词统计与每日日志。
 >
@@ -10,7 +10,7 @@
 
 1. `HOW-TO-STUDY.md` —— 每天 45–60 分钟怎么切、三遍精听法怎么用、单词怎么记才算记住
 2. `plan/README.md` —— 28 天总表，每天听哪一段、练什么、记多少词
-3. `reference/resources.md` —— 23 段材料的标题、时长、难度、对应 Section 与本地路径
+3. `reference/resources.md` —— 31 段材料的标题、时长、难度、对应 Section 与本地路径
 
 ## 每天怎么用
 
@@ -48,7 +48,7 @@
 - `plan/` 每周任务卡（week1–week4），含每日具体动作和验收标准
 - `logs/` 每日记录，从 `templates/daily-log.md` 复制生成
 - `templates/` 日志模板、单词总表 `vocabulary.csv`
-- `reference/resources.md` 15 段材料清单与补充在线资源
+- `reference/resources.md` 31 段材料清单与补充在线资源
 - `reference/ielts-listening.md` 雅思听力题型、评分与常见陷阱
 - `materials/` **仅本地**：音频、双语文字稿、SRT 字幕、带内嵌字幕的 MKV、清单（不上传）
 - `scripts/new_log.py` 一键生成当天日志（可选）

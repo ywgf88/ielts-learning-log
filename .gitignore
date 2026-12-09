@@ -1,0 +1,6 @@
+# 建表工作目录（Excel 生成脚本与中间产物）
+.*.ref/
+
+# Python 缓存
+__pycache__/
+*.pyc

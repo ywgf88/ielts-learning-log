@@ -2,6 +2,8 @@
 
 一套能照着做、能打卡、能统计单词量的雅思听力自学计划。核心材料为 **15 段 3–5 分钟英语听力**，每段都配 **双语文字稿（.txt，含中文对照与生词音标表）**、**字幕文件（.srt）** 和 **内嵌字幕的 MKV**，按 IELTS 听力四个 Section 的场景分类。
 
+> **本地学习，GitHub 存记录**：音频、字幕、双语稿等学习材料只保存在本机 `materials/`（已加入 `.gitignore`，不上传）；本仓库只放计划、打卡、单词统计与每日日志。
+>
 > 材料来自 ELLLO（English Listening Lesson Library Online），面向英语学习者免费开放。音频与文字稿的版权归原作者所有，本仓库仅作个人学习索引与整理，不用于商业分发。来源链接见每段文字稿头部。
 
 ## 先读这三个文件
@@ -33,7 +35,7 @@
 | S3 | 教育/职场讨论（教师、学习、外包） | 06–08 | 3 |
 | S4 | 学术独白（科技、环境、健康） | 09–13、15 | 6 |
 
-全部音频 184–280 秒，符合 3–5 分钟的要求。文件位于 `materials/audio/`，字幕位于 `materials/transcript/`，机器可读清单在 `materials/manifest.json`。
+全部音频 184–280 秒，符合 3–5 分钟的要求。**材料只在本机**：音频在 `materials/audio/`，字幕与双语稿在 `materials/transcript/`，清单在 `materials/manifest.json`。这些目录不会上传 GitHub。
 
 每段 `.txt` 文字稿包含两部分：① 生词与词组表（IPA 音标 + 词性 + 中文释义 + 例句）；② 逐段中英双语对照（保留原说话人标注）。建议先盲听，再对照文字稿核对，最后研究生词表。
 
@@ -48,8 +50,9 @@
 - `templates/` 日志模板、单词总表 `vocabulary.csv`
 - `reference/resources.md` 15 段材料清单与补充在线资源
 - `reference/ielts-listening.md` 雅思听力题型、评分与常见陷阱
-- `materials/` 音频、文字稿、SRT 字幕、带内嵌字幕的 MKV、清单
+- `materials/` **仅本地**：音频、双语文字稿、SRT 字幕、带内嵌字幕的 MKV、清单（不上传）
 - `scripts/new_log.py` 一键生成当天日志（可选）
+- `scripts/sync_records.sh` 一键把学习记录提交并推送到 GitHub（不碰材料）
 
 ## 单词量目标
 

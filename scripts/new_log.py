@@ -67,10 +67,16 @@ def main() -> None:
     content = re.sub(r"- 日期：", f"- 日期：{date.today().isoformat()}", content, count=1)
     if material and material[0].isdigit():
         num = material.split()[0]
-        sec = next((p.name.split("_")[1].split(".")[0]
-                    for p in (ROOT / "materials" / "audio").glob(f"{num}_*.mp3")), "S1")
-        content = content.replace(f"XX_S1.mp3", f"{num}_{sec}.mp3")
-        content = content.replace(f"XX_S1.txt", f"{num}_{sec}.txt")
+        # 从三档目录中定位音频，取回难度与 Section
+        found = next((p for p in (ROOT / "materials").glob(f"*/audio/{num}_*.mp3")), None)
+        if found:
+            lvl = found.parent.parent.name       # B1 / B2 / C1
+            sec = found.name.split("_")[1].split(".")[0]
+        else:
+            lvl, sec = "B1", "S1"
+        content = content.replace("XX_S1.mp3", f"{num}_{sec}.mp3")
+        content = content.replace("XX_S1.txt", f"{num}_{sec}.txt")
+        content = content.replace("<难度>", lvl)
 
     target.write_text(content, encoding="utf-8")
     print(f"已生成 {target.relative_to(ROOT)}")

@@ -1,6 +1,6 @@
 # 28 天计划总表
 
-四个阶段，每阶段 7 天（第 7、14、21、28 天为复盘日）。材料编号对应 `reference/resources.md` 和 `materials/audio/`。
+四个阶段，每阶段 7 天（第 7、14、21、28 天为复盘日）。材料编号对应 `reference/resources.md`；音频按难度位于 `materials/<B1 或 B2 或 C1>/audio/`。
 
 ## 阶段目标
 

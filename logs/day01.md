@@ -2,7 +2,7 @@
 
 - 日期：2026-12-09
 - 用时：听 __ 分钟 / 记词 __ 分钟 / 跟读 __ 分钟
-- 材料：`materials/audio/01_S1.mp3` ｜ 文字稿：`materials/transcript/01_S1.txt`
+- 材料：`materials/B2/audio/01_S1.mp3` ｜ 文字稿：`materials/B2/transcript/01_S1.txt`
 
 ## 今日数据
 

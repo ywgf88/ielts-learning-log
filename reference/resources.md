@@ -2,52 +2,53 @@
 
 ## 一、本地材料（31 段，183–282 秒）
 
-> 材料全部只在本机 `materials/`，不会上传 GitHub。按难度分三档：
-> - **01–15**：B1–C1 基础材料
-> - **16–23**：C1 进阶材料，主题更贴近雅思 Part 3/4 的抽象讨论
-> - **24–31**：B1 过渡材料，双人生活对话，语速与句式更平缓，适合觉得 C1 偏难时先练
+> 材料全部只在本机 `materials/`，**按难度分三档目录存放**，不会上传 GitHub。建议学习顺序 B1 → B2 → C1。
+> - `materials/B1/`（9 段）：初中级生活对话，语速与句式平缓
+> - `materials/B2/`（10 段）：中级场景独白与讨论
+> - `materials/C1/`（12 段）：进阶，主题贴近雅思 Part 3/4 抽象讨论
 >
-> 每段文字稿均含中文对照与生词音标表。
+> 每档目录内各有 `audio/`、`transcript/`、`video/` 三个子目录，文件名保持 `NN_Sx`。每段文字稿均含中文对照与生词音标表。
 
-来源：ELLLO（English Listening Lesson Library Online）。每段含：
-- 音频：`materials/audio/NN_Sx.mp3`（64 kbps 单声道，便于仓库存放）
-- 文字稿：`materials/transcript/NN_Sx.txt`（含来源链接与原文）
-- 字幕：`materials/transcript/NN_Sx.srt`（**时间为按语速估算**，供播放器加载；精确内容以 `.txt` 为准）
-- 清单：`materials/manifest.json`（机器可读）
+来源：ELLLO（English Listening Lesson Library Online）。每段含（以下路径以难度目录为基准）：
+- 音频：`materials/<难度>/audio/NN_Sx.mp3`（64 kbps 单声道）
+- 文字稿：`materials/<难度>/transcript/NN_Sx.txt`（含来源链接与中文对照）
+- 字幕：`materials/<难度>/transcript/NN_Sx.srt`（**时间为按语速估算**；精确内容以 `.txt` 为准）
+- 视频：`materials/<难度>/video/NN_Sx.mkv`（内嵌默认字幕轨，VLC 打开即显示）
+- 清单：`materials/manifest.json`（机器可读，含 `level_dir` 字段）
 
 | # | 标题 | 时长 | 难度 | IELTS 场景 | 话题 | 本地文件 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Hotel for Her | 187s | B2 | S1 服务对话 | 住宿/酒店 | `01_S1` |
-| 02 | Wedding Review | 215s | B2 | S1 叙事对话 | 活动筹备 | `02_S1` |
-| 03 | Mega Cities | 243s | B1 | S2 社会独白 | 城市/社会 | `03_S2` |
-| 04 | New York Tips | 189s | B2 | S2 建议独白 | 城市/旅游 | `04_S2` |
-| 05 | Life Without Cars | 218s | B2 | S2 观点独白 | 交通/环保 | `05_S2` |
-| 06 | Best Teacher | 240s | B2 | S3 教育讨论 | 教育/教师 | `06_S3` |
-| 07 | Students by Age | 246s | B2 | S3 对比讨论 | 教育/学习 | `07_S3` |
-| 08 | Outsourcing | 242s | C1 | S3 职场讨论 | 商业/职场 | `08_S3` |
-| 09 | Robots and AI | 257s | B2 | S4 学术独白 | 科技/AI | `09_S4` |
-| 10 | Technology Today | 270s | B2 | S4 学术独白 | 科技 | `10_S4` |
-| 11 | Climate Choice | 184s | C1 | S4 学术独白 | 环境/气候 | `11_S4` |
-| 12 | Mental Health Matters | 280s | C1 | S4 学术独白 | 健康 | `12_S4` |
-| 13 | The Cost of Living | 248s | C1 | S4 学术独白 | 经济/生活 | `13_S4` |
-| 14 | Zen Life | 242s | B2 | S2 访谈 | 心理/健康 | `14_S2` |
-| 15 | Meditation | 217s | B2 | S4 科普独白 | 心理/健康 | `15_S4` |
-| 16 | Travel Experiences | 282s | C1 | S2 访谈 | 旅行/文化 | `16_S2` |
-| 17 | Physical Health | 271s | C1 | S4 健康对话 | 健康/医学 | `17_S4` |
-| 18 | Working Overseas | 218s | C1 | S3 职场讨论 | 职场/海外工作 | `18_S3` |
-| 19 | The Real World | 255s | C1 | S4 访谈 | 社会/现实认知 | `19_S4` |
-| 20 | High Cost of Tourism | 210s | C1 | S4 访谈 | 地理/旅游 | `20_S4` |
-| 21 | Road Regulations | 199s | C1 | S2 观点讨论 | 社会/交通法规 | `21_S2` |
-| 22 | Economy and Life | 196s | C1 | S4 访谈 | 经济/生活 | `22_S4` |
-| 23 | Life on the Road | 183s | C1 | S2 访谈 | 生活方式 | `23_S2` |
-| 24 | Musical Talents | 201s | B1 | S3 兴趣对话 | 音乐/乐器 | `24_S3` |
-| 25 | Travel in Southeast Asia | 208s | B1 | S2 访谈 | 东南亚/远程工作 | `25_S2` |
-| 26 | A Car Accident | 214s | B1 | S1 叙事对话 | 事故/就医 | `26_S1` |
-| 27 | Going Local | 234s | B1 | S2 文化对话 | 跨文化生活 | `27_S2` |
-| 28 | Dream Time | 237s | B1 | S4 话题对话 | 心理/梦境 | `28_S4` |
-| 29 | Sleeping Patterns | 238s | B1 | S4 健康对话 | 睡眠习惯 | `29_S4` |
-| 30 | Tips for Sri Lanka | 239s | B1 | S2 景点介绍 | 斯里兰卡/佛牙节 | `30_S2` |
-| 31 | 20 Years Abroad | 248s | B1 | S3 经历访谈 | 海外生活 | `31_S3` |
+| 01 | Hotel for Her | 187s | B2 | S1 服务对话 | 住宿/酒店 | `B2/01_S1` |
+| 02 | Wedding Review | 215s | B2 | S1 叙事对话 | 活动筹备 | `B2/02_S1` |
+| 03 | Mega Cities | 243s | B1 | S2 社会独白 | 城市/社会 | `B1/03_S2` |
+| 04 | New York Tips | 189s | B2 | S2 建议独白 | 城市/旅游 | `B2/04_S2` |
+| 05 | Life Without Cars | 218s | B2 | S2 观点独白 | 交通/环保 | `B2/05_S2` |
+| 06 | Best Teacher | 240s | B2 | S3 教育讨论 | 教育/教师 | `B2/06_S3` |
+| 07 | Students by Age | 246s | B2 | S3 对比讨论 | 教育/学习 | `B2/07_S3` |
+| 08 | Outsourcing | 242s | C1 | S3 职场讨论 | 商业/职场 | `C1/08_S3` |
+| 09 | Robots and AI | 257s | B2 | S4 学术独白 | 科技/AI | `B2/09_S4` |
+| 10 | Technology Today | 270s | B2 | S4 学术独白 | 科技 | `B2/10_S4` |
+| 11 | Climate Choice | 184s | C1 | S4 学术独白 | 环境/气候 | `C1/11_S4` |
+| 12 | Mental Health Matters | 280s | C1 | S4 学术独白 | 健康 | `C1/12_S4` |
+| 13 | The Cost of Living | 248s | C1 | S4 学术独白 | 经济/生活 | `C1/13_S4` |
+| 14 | Zen Life | 242s | B2 | S2 访谈 | 心理/健康 | `B2/14_S2` |
+| 15 | Meditation | 217s | B2 | S4 科普独白 | 心理/健康 | `B2/15_S4` |
+| 16 | Travel Experiences | 282s | C1 | S2 访谈 | 旅行/文化 | `C1/16_S2` |
+| 17 | Physical Health | 271s | C1 | S4 健康对话 | 健康/医学 | `C1/17_S4` |
+| 18 | Working Overseas | 218s | C1 | S3 职场讨论 | 职场/海外工作 | `C1/18_S3` |
+| 19 | The Real World | 255s | C1 | S4 访谈 | 社会/现实认知 | `C1/19_S4` |
+| 20 | High Cost of Tourism | 210s | C1 | S4 访谈 | 地理/旅游 | `C1/20_S4` |
+| 21 | Road Regulations | 199s | C1 | S2 观点讨论 | 社会/交通法规 | `C1/21_S2` |
+| 22 | Economy and Life | 196s | C1 | S4 访谈 | 经济/生活 | `C1/22_S4` |
+| 23 | Life on the Road | 183s | C1 | S2 访谈 | 生活方式 | `C1/23_S2` |
+| 24 | Musical Talents | 201s | B1 | S3 兴趣对话 | 音乐/乐器 | `B1/24_S3` |
+| 25 | Travel in Southeast Asia | 208s | B1 | S2 访谈 | 东南亚/远程工作 | `B1/25_S2` |
+| 26 | A Car Accident | 214s | B1 | S1 叙事对话 | 事故/就医 | `B1/26_S1` |
+| 27 | Going Local | 234s | B1 | S2 文化对话 | 跨文化生活 | `B1/27_S2` |
+| 28 | Dream Time | 237s | B1 | S4 话题对话 | 心理/梦境 | `B1/28_S4` |
+| 29 | Sleeping Patterns | 238s | B1 | S4 健康对话 | 睡眠习惯 | `B1/29_S4` |
+| 30 | Tips for Sri Lanka | 239s | B1 | S2 景点介绍 | 斯里兰卡/佛牙节 | `B1/30_S2` |
+| 31 | 20 Years Abroad | 248s | B1 | S3 经历访谈 | 海外生活 | `B1/31_S3` |
 
 **场景映射依据**：S1 = 日常生活服务对话；S2 = 社会场景独白；S3 = 教育/培训场景多方讨论；S4 = 学术话题独白。本仓库材料是按场景**近似归类**用于训练，并非真题。
 

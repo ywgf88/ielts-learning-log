@@ -2,7 +2,7 @@
 
 - 日期：
 - 用时：听 __ 分钟 / 记词 __ 分钟 / 跟读 __ 分钟
-- 材料：`materials/audio/XX_S1.mp3` ｜ 文字稿：`materials/transcript/XX_S1.txt`
+- 材料：`materials/<难度>/audio/XX_S1.mp3` ｜ 文字稿：`materials/<难度>/transcript/XX_S1.txt`
 
 ## 今日数据
 

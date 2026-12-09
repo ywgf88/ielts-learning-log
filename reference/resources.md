@@ -1,6 +1,8 @@
 # 资源清单
 
-## 一、本地材料（15 段，184–280 秒）
+## 一、本地材料（23 段，183–282 秒）
+
+> 材料全部只在本机 `materials/`，不会上传 GitHub。前 15 段难度 B1–C1，后 8 段（16–23）为新增 C1 进阶材料，主题更贴近雅思 Part 3/4 的抽象讨论。每段文字稿均含中文对照与生词音标表。
 
 来源：ELLLO（English Listening Lesson Library Online）。每段含：
 - 音频：`materials/audio/NN_Sx.mp3`（64 kbps 单声道，便于仓库存放）
@@ -25,6 +27,14 @@
 | 13 | The Cost of Living | 248s | C1 | S4 学术独白 | 经济/生活 | `13_S4` |
 | 14 | Zen Life | 242s | B2 | S2 访谈 | 心理/健康 | `14_S2` |
 | 15 | Meditation | 217s | B2 | S4 科普独白 | 心理/健康 | `15_S4` |
+| 16 | Travel Experiences | 282s | C1 | S2 访谈 | 旅行/文化 | `16_S2` |
+| 17 | Physical Health | 271s | C1 | S4 健康对话 | 健康/医学 | `17_S4` |
+| 18 | Working Overseas | 218s | C1 | S3 职场讨论 | 职场/海外工作 | `18_S3` |
+| 19 | The Real World | 255s | C1 | S4 访谈 | 社会/现实认知 | `19_S4` |
+| 20 | High Cost of Tourism | 210s | C1 | S4 访谈 | 地理/旅游 | `20_S4` |
+| 21 | Road Regulations | 199s | C1 | S2 观点讨论 | 社会/交通法规 | `21_S2` |
+| 22 | Economy and Life | 196s | C1 | S4 访谈 | 经济/生活 | `22_S4` |
+| 23 | Life on the Road | 183s | C1 | S2 访谈 | 生活方式 | `23_S2` |
 
 **场景映射依据**：S1 = 日常生活服务对话；S2 = 社会场景独白；S3 = 教育/培训场景多方讨论；S4 = 学术话题独白。本仓库材料是按场景**近似归类**用于训练，并非真题。
 
@@ -45,6 +55,14 @@
 13. https://elllo.org/english/1301/T1326-Dan-LivingCosts.htm
 14. https://elllo.org/english/1501/1527-mark-zen.htm
 15. https://elllo.org/english/1501/1528-mark-meditation.htm
+16. https://elllo.org/english/1501/1536-Tony-Travel.htm
+17. https://elllo.org/english/1501/1530-Tahia-UK-Physical-Health.htm
+18. https://elllo.org/english/1201/1247-Todd-Overseas.htm
+19. https://elllo.org/english/1151/T1182-Katia-Realworld.html
+20. https://elllo.org/english/1151/T1178-Felipe-Galapogols.html
+21. https://elllo.org/english/1151/T1172-Nathan-Regulation.html
+22. https://elllo.org/english/1151/T1156-Maria-Economy.html
+23. https://elllo.org/english/1201/1249-Todd-Life.htm
 
 ## 二、补充在线资源（完成 28 天后使用）
 

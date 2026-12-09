@@ -17,7 +17,8 @@
 - 音频：`materials/<档>/audio/NN_Sx.mp3`（64 kbps 单声道）
 - 文字稿：`materials/<档>/transcript/NN_Sx.txt`（含来源链接与中文对照）
 - 字幕：`materials/<档>/transcript/NN_Sx.srt`（01–36 **时间按约 150 词/分钟估算**；**37、38–43、44–49 按实际拼接位置逐句生成，片段起止精确到帧**，38–43 片段内部按句长比例分配，44–49 的长音频按语音转写时间戳分句）
-- 视频：`materials/<档>/video/NN_Sx.mkv`（内嵌字幕轨，标记 default + forced + language=eng，VLC / PotPlayer 打开即显示）
+- 视频：`materials/<档>/video/NN_Sx.mkv`（内嵌字幕轨，标记 default + forced + language=eng）
+- 硬字幕：`materials/<档>/video/NN_Sx_hard.mkv`（字幕烧进画面，49 段各一份，任何播放器都显示，无需字幕设置）
 - 阅读版：`materials/read/<档>/NN_Sx.md`（Markdown 副本，供实时预览编辑器使用）
 - 清单：`materials/manifest.json`（机器可读，含 `level_dir` 字段）
 
@@ -135,6 +136,7 @@
 - 在 VLC / PotPlayer 等播放器中加载，边听边看。
 - 做逐句听写时快速定位段落。
 - **同目录同名副本**：`audio/` 下另有与 MP3 同名的 `.srt`（UTF-8 BOM）。PotPlayer 打开 `NN.mp3` 会自动外挂加载；VLC 播放纯 MP3 不渲染字幕，请改用 `video/` 的 `.mkv`。
-- **字幕不显示排查**：右键 → 字幕 → 显示字幕 / 选择字幕；F5 → 字幕 → 勾选「自动加载外挂字幕文件」并把编码设为 UTF-8；内嵌字幕不渲染时把字幕滤镜切为「内置字幕处理器」；仍不行直接播 MKV。
+- **字幕不显示排查**：右键 → 字幕 → 显示字幕 / 选择字幕；F5 → 字幕 → 勾选「自动加载外挂字幕文件」并把编码设为 UTF-8；内嵌字幕不渲染时把字幕滤镜切为「内置字幕处理器」。
+- **零设置方案**：播 `video/NN_hard.mkv`，字幕已烧进画面，不依赖任何播放器字幕开关；该版本不含字幕轨，不会与画面叠出双份。
 
 若发现某句时间明显偏移，以 `.txt` 文字稿为准，不要据此怀疑自己的听力。

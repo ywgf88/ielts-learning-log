@@ -80,24 +80,34 @@ materials/
 
 **关于「Mind the gap」**：标准说法是 **Mind the gap**（不是 *mind your gap*），完整版 *Please mind the gap between the train and the platform.* 伦敦地铁用 mind（留意），美式常说 *Watch the gap / Watch your step*。广播原声来自 Rail-Announcements 的 TfL FOI 公开档案（Piccadilly 线由 Julie Berry 播报、Bakerloo/Central 线由 Adrian Hieatt 播报）、archive.org `waterloo-city`（Emma Clarke，CC0）与 `MindTheGap_116`（Monument 站实录，CC BY-NC 3.0）——全部为真实播报原声，非语音合成，不是车厢私密录音。长音频按语音转写时间戳分句，SRT 片段起止精确到帧。仅个人本地学习使用，不上传 GitHub。
 
-各档目录下（含 `LondonBus/`、`BusTalk/`、`Tube/`）各有 `audio/`（MP3 + 一份**同名 `.srt` 副本**，供播放器自动外挂）、`transcript/`（双语 .txt + 原始 .srt 字幕）、`video/`（内嵌字幕 MKV）三个子目录，文件名保持 `NN_Sx` / `NN_BUS` / `NN_TUBE` 编号不变。这些目录不会上传 GitHub。建议学习顺序：A2 → B1 → B2 → C1；觉得吃力就退回低一档。
+各档目录下（含 `LondonBus/`、`BusTalk/`、`Tube/`）各有 `audio/`（MP3 + 一份**同名 `.srt` 副本**，供播放器自动外挂）、`transcript/`（双语 .txt + 原始 .srt 字幕）、`video/`（内嵌字幕 MKV + **硬字幕版 `NN_hard.mkv`**）三个子目录，文件名保持 `NN_Sx` / `NN_BUS` / `NN_TUBE` 编号不变。这些目录不会上传 GitHub。建议学习顺序：A2 → B1 → B2 → C1；觉得吃力就退回低一档。
 
 每段 `.txt` 文字稿包含两部分：① 生词与词组表（IPA 音标 + 词性 + 中文释义 + 例句）；② 逐段中英双语对照（保留原说话人标注）。建议先盲听，再对照文字稿核对，最后研究生词表。
 
 **想更好看地读**：`.txt` 里含 Markdown 表格与加粗标记，纯文本打开会看到一堆竖线。`materials/read/<难度>/NN_Sx.md` 是同一内容的 Markdown 阅读版，用支持实时预览的编辑器（如 Fluent MD、Typora、VS Code）打开即可看到排版好的生词表。它是副本，改动双语稿后在根目录执行 `python scripts/make_readable.py` 重新生成。
 
-## 播放与字幕（VLC / PotPlayer）
+## 播放与字幕
 
-**最稳的方式（两个播放器通吃）**：打开同档 `video/` 下的 `.mkv`。字幕已内嵌进 MKV，音视频与原始 MP3 一致（时长差 < 0.1 秒），字幕轨标记为 **default + forced + language=eng**，播放器会自动选中，打开即显示。
+**不想折腾播放器设置，就播 `video/NN_hard.mkv`（硬字幕版）**：字幕已直接烧进画面，任何播放器（PotPlayer / VLC / mpv / 系统自带播放器）打开都一定显示 —— 不用开「显示字幕」、不用字幕滤镜、不依赖外挂文件。白字黑边、底部居中、长句自动换行、中文正常。49 段各有一份，文件名是原 MKV 加 `_hard` 后缀，音频与原始 MP3 一致。
 
-**PotPlayer 直接听 MP3**：`audio/` 里已为每段 MP3 放了一份**同名 `.srt`**（UTF-8 带 BOM），PotPlayer 打开 `NN.mp3` 会自动加载同目录同名外挂字幕，不用手动添加。这正是 PotPlayer 比 VLC 方便的地方 —— **VLC 播放纯 MP3 不渲染字幕，只能用 `.mkv`**。
+按需求三选一：
 
-**字幕还是不显示时，按顺序查**：
+| 想做什么 | 打开哪个文件 | 说明 |
+| --- | --- | --- |
+| **看着字幕精听 / 跟读** | `video/NN_hard.mkv` | 硬字幕，零设置，最省心 |
+| **第一遍盲听（不看字幕）** | `audio/NN.mp3` | 纯音频，配 `transcript/NN.txt` 核对 |
+| **字幕可开关** | `video/NN.mkv` | 软字幕轨（default + forced + language=eng），需播放器支持内嵌字幕 |
+
+> 硬字幕版**不含字幕轨**（避免和烧录画面叠出两份字幕）；原 MKV、MP3、SRT 全部保留，没有覆盖。硬字幕版视频为 10fps 纯色背景，文件约 3–4 MB/段。
+
+**PotPlayer 里软字幕不显示时**，按顺序查：
 
 1. 右键 → **字幕 → 显示字幕**（确保打勾）；再到 字幕 → 选择字幕，选中 `.srt` 或「内嵌字幕 / 第 1 条字幕」。
 2. F5 参数选项 → 字幕 → 勾选 **自动加载外挂字幕文件**，字幕编码设为 **UTF-8 / 自动检测**（同名副本已带 BOM，正常不会乱码）。
 3. 内嵌字幕不渲染：F5 → 滤镜 → 字幕滤镜，改用 **内置字幕处理器**（装过 xy-VSFilter / DirectVobSub 且被禁用时，容易出现「有轨但不显示」）。
-4. 兜底：直接播 `video/` 的 `.mkv`，绕开外挂字幕逻辑。
+4. 不想查了就直接播 `NN_hard.mkv`。
+
+**VLC 播放纯 MP3 不渲染字幕**，只能用 `.mkv`；PotPlayer 打开 `audio/NN.mp3` 会自动加载同目录同名 `.srt`（UTF-8 带 BOM），这是它比 VLC 方便的地方。
 
 > 01–36 的 SRT 时间轴是按语速估算的，单句有偏移属正常，逐句核对以 `.txt` 文字稿为准。
 
@@ -110,7 +120,7 @@ materials/
 - `templates/` 日志模板、单词总表 `vocabulary.csv`
 - `reference/resources.md` 49 段材料清单与补充在线资源
 - `reference/ielts-listening.md` 雅思听力题型、评分与常见陷阱
-- `materials/` **仅本地**：音频、双语文字稿、SRT 字幕、带内嵌字幕的 MKV、Markdown 阅读版、清单（不上传）
+- `materials/` **仅本地**：音频、双语文字稿、SRT 字幕、带内嵌字幕的 MKV、硬字幕版 MKV、Markdown 阅读版、清单（不上传）
 - `scripts/new_log.py` 一键生成当天日志（可选）
 - `scripts/make_readable.py` 从双语稿重新生成 `materials/read/` 的 Markdown 阅读版
 - `scripts/sync_records.sh` 一键把学习记录提交并推送到 GitHub（不碰材料）

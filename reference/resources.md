@@ -1,21 +1,22 @@
 # 资源清单
 
-## 一、本地材料（43 段，183–294 秒）
+## 一、本地材料（49 段，183–294 秒）
 
-> 材料全部只在本机 `materials/`，不会上传 GitHub。01–36 按难度分四档，建议学习顺序 A2 → B1 → B2 → C1；第 37 段为真实报站原声，38–43 为「伦敦公交 · 真人对话」专题，均单独成档。
+> 材料全部只在本机 `materials/`，不会上传 GitHub。01–36 按难度分四档，建议学习顺序 A2 → B1 → B2 → C1；第 37 段为真实公交报站原声，38–43 为「伦敦公交 · 真人对话」专题，44–49 为「伦敦地铁 · The Tube」专题，均单独成档。
 > - `materials/A2/`（5 段）：高初级，慢速日常对话，最基础的入门层
 > - `materials/B1/`（9 段）：初中级生活对话，语速与句式平缓
 > - `materials/B2/`（10 段）：中级场景独白与讨论
 > - `materials/C1/`（12 段）：进阶，主题贴近雅思 Part 3/4 抽象讨论
 > - `materials/LondonBus/`（1 段）：**真实伦敦公交报站原声**，不计入难度递进
 > - `materials/BusTalk/`（6 段）：**真人录制公交情景对话**（乘客↔司机 / 售票员 / 乘客之间）+ TfL 真实报站串场，38–43，A2–B1，不计入难度递进
+> - `materials/Tube/`（6 段）：**TfL 各线路真实广播原声**（Piccadilly / Bakerloo / Central / Waterloo & City）+ 真人地铁问路对话，44–49，A2–B1，不计入难度递进
 >
-> 每档目录内各有 `audio/`、`transcript/`、`video/` 三个子目录，文件名保持 `NN_Sx`。每段文字稿均含中文对照与生词音标表。
+> 每档目录内各有 `audio/`、`transcript/`、`video/` 三个子目录，分级材料文件名保持 `NN_Sx`，交通专题分别为 `NN_BUS` / `NN_TUBE`。每段文字稿均含中文对照与生词音标表。
 
-来源：01–36 来自 ELLLO（English Listening Lesson Library Online）；第 37 段来自 TfL 依《信息自由法 2000》公开的 iBus 报站音频（播音 Emma Hignett，标准英式 RP）；38–43 来自 ESL Fast《Taking the Bus》真人情景对话、tingroom 实用英语对话（明确的乘客↔司机）、ELLLO 真人访谈，并以 TfL iBus 真实报站原声作章节串场。真实车厢内乘客与司机的私密录音无公开合法版本，故 38–43 采用公开出版的真人录制对话，全部为真人或真实原声、非语音合成。
+来源：01–36 来自 ELLLO（English Listening Lesson Library Online）；第 37 段来自 TfL 依《信息自由法 2000》公开的 iBus 报站音频（播音 Emma Hignett，标准英式 RP）；38–43 来自 ESL Fast《Taking the Bus》真人情景对话、tingroom 实用英语对话（明确的乘客↔司机）、ELLLO 真人访谈，并以 TfL iBus 真实报站原声作章节串场。真实车厢内乘客与司机的私密录音无公开合法版本，故 38–43 采用公开出版的真人录制对话，全部为真人或真实原声、非语音合成。 44–49 来自 Rail-Announcements 组织的 TfL 伦敦地铁广播 FOI 公开档案（tfl-piccadilly-line / tfl-bakerloo-line / tfl-central-line，播报 Julie Berry、Adrian Hieatt）、archive.org `waterloo-city`（Waterloo & City 线官方广播，Emma Clarke，CC0）、`MindTheGap_116`（Monument 站 2009 年真实站台实录，CC BY-NC 3.0），另有 ESL Fast 与 ESL Podcast 938 的真人地铁问路对话（美式，作听辨对照）。
 - 音频：`materials/<档>/audio/NN_Sx.mp3`（64 kbps 单声道）
 - 文字稿：`materials/<档>/transcript/NN_Sx.txt`（含来源链接与中文对照）
-- 字幕：`materials/<档>/transcript/NN_Sx.srt`（01–36 **时间按约 150 词/分钟估算**；**37、38–43 按实际拼接位置逐句生成，片段起止精确到帧**，38–43 片段内部按句长比例分配）
+- 字幕：`materials/<档>/transcript/NN_Sx.srt`（01–36 **时间按约 150 词/分钟估算**；**37、38–43、44–49 按实际拼接位置逐句生成，片段起止精确到帧**，38–43 片段内部按句长比例分配，44–49 的长音频按语音转写时间戳分句）
 - 视频：`materials/<档>/video/NN_Sx.mkv`（内嵌默认字幕轨，VLC 打开即显示）
 - 阅读版：`materials/read/<档>/NN_Sx.md`（Markdown 副本，供实时预览编辑器使用）
 - 清单：`materials/manifest.json`（机器可读，含 `level_dir` 字段）
@@ -65,6 +66,12 @@
 | 41 | 意外状况 · Wrong Bus & Delays | 294s | A2-B1 | S1 交通对话 | 晚点/上错车/乘客↔司机 | `BusTalk/41_BUS` |
 | 42 | 车上闲聊与地标站名 · Small Talk & Stops | 244s | A2-B1 | S2 交通广播 | 真人对话+真实地标报站 | `BusTalk/42_BUS` |
 | 43 | 伦敦双层巴士真人访谈 · Real Voices | 220s | A2-B1 | S2 访谈 | 英音真人访谈/文化背景 | `BusTalk/43_BUS` |
+| 44 | Mind the gap｜站台与车门安全 | 204s | A2-B1 | S1 交通广播 | 站台间隙/车门/随身物品 | `Tube/44_TUBE` |
+| 45 | This is …｜Piccadilly 线站名听辨 | 206s | A2-B1 | S1 交通广播 | 59 个站名/英式专名辨音 | `Tube/45_TUBE` |
+| 46 | The next station is…｜下一站与开门侧 | 258s | A2-B1 | S1 交通广播 | 下一站/终点站/开门侧 | `Tube/46_TUBE` |
+| 47 | Change here for…｜换乘、终点与道别 | 193s | A2-B1 | S2 交通广播 | 换乘线路名/终点清客/致谢 | `Tube/47_TUBE` |
+| 48 | We apologise for any inconvenience｜延误与突发广播 | 242s | A2-B1 | S2 公告听力 | 封闭/安全警报/疏散等 27 条公告 | `Tube/48_TUBE` |
+| 49 | 地铁问路与乘车｜真人对话 + 真实广播串场 | 260s | A2-B1 | S1 交通对话 | 买票/闸机/换乘票/问路 | `Tube/49_TUBE` |
 
 **场景映射依据**：S1 = 日常生活服务对话；S2 = 社会场景独白；S3 = 教育/培训场景多方讨论；S4 = 学术话题独白。本仓库材料是按场景**近似归类**用于训练，并非真题。
 
@@ -108,6 +115,7 @@
 36. https://elllo.org/english/1451/1452-AimeeTodd-Routines.htm
 37. https://github.com/Rail-Announcements/tfl-ibus-announcements （TfL FOI 公开页：https://tfl.gov.uk/corporate/transparency/freedom-of-information/foi-request-detail?referenceId=FOI-0371-2324）
 38–43. https://www.eslfast.com/robot/bus.htm （ESL Fast《Taking the Bus》15 课真人对话） / https://tingroom.com/ （实用英语对话 36、42：乘客↔司机） / https://elllo.org/ （真人访谈） / https://github.com/Rail-Announcements/tfl-ibus-announcements （TfL iBus 真实报站串场）
+44–49. https://github.com/Rail-Announcements/tfl-piccadilly-line | tfl-bakerloo-line | tfl-central-line （伦敦地铁真实广播 FOI 档案） / https://archive.org/details/waterloo-city （W&C 线官方广播，CC0） / https://archive.org/details/MindTheGap_116 （Monument 站站台实录，CC BY-NC 3.0） / https://www.eslfast.com/robot/travel.htm （真人 Ground Transportation 对话） / ESL Podcast 938《Learning to Ride the Subway》（真人地铁买票对话）
 
 ## 二、补充在线资源（完成 28 天后使用）
 
@@ -123,7 +131,7 @@
 
 ## 三、SRT 字幕说明
 
-01–36 的 `.srt` **文本内容来自课程原文字稿**，但**时间轴是按约 150 词/分钟估算**生成的，并非逐字转写对齐。37 与 38–43 则由短音频片段按实际时长拼接，SRT 片段起止精确到帧。用途：
+01–36 的 `.srt` **文本内容来自课程原文字稿**，但**时间轴是按约 150 词/分钟估算**生成的，并非逐字转写对齐。37、38–43 与 44–49 则由短音频片段按实际时长拼接，SRT 片段起止精确到帧。用途：
 - 在 VLC / PotPlayer 等播放器中加载，边听边看。
 - 做逐句听写时快速定位段落。
 

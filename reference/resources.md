@@ -1,8 +1,8 @@
 # 资源清单
 
-## 一、本地材料（49 段，183–294 秒）
+## 一、本地材料（53 段，183–315 秒）
 
-> 材料全部只在本机 `materials/`，不会上传 GitHub。01–36 按难度分四档，建议学习顺序 A2 → B1 → B2 → C1；第 37 段为真实公交报站原声，38–43 为「伦敦公交 · 真人对话」专题，44–49 为「伦敦地铁 · The Tube」专题，均单独成档。
+> 材料全部只在本机 `materials/`，不会上传 GitHub。01–36 按难度分四档，建议学习顺序 A2 → B1 → B2 → C1；第 37 段为真实公交报站原声，38–43 为「伦敦公交 · 真人对话」专题，44–49 为「伦敦地铁 · The Tube」专题，50–53 为「2024 听力练习 · 完整 Section」专题，均单独成档。
 > - `materials/A2/`（5 段）：高初级，慢速日常对话，最基础的入门层
 > - `materials/B1/`（9 段）：初中级生活对话，语速与句式平缓
 > - `materials/B2/`（10 段）：中级场景独白与讨论
@@ -10,15 +10,16 @@
 > - `materials/LondonBus/`（1 段）：**真实伦敦公交报站原声**，不计入难度递进
 > - `materials/BusTalk/`（6 段）：**真人录制公交情景对话**（乘客↔司机 / 售票员 / 乘客之间）+ TfL 真实报站串场，38–43，A2–B1，不计入难度递进
 > - `materials/Tube/`（6 段）：**TfL 各线路真实广播原声**（Piccadilly / Bakerloo / Central / Waterloo & City）+ 真人地铁问路对话，44–49，A2–B1，不计入难度递进
+> - `materials/Exam2024/`（4 段）：**2024 听力练习完整 Section**，50–53，Exam，按四个 Section 切开、剪掉读题静音，不计入难度递进
 >
 > 每档目录内各有 `audio/`、`transcript/`、`video/` 三个子目录，分级材料文件名保持 `NN_Sx`，交通专题分别为 `NN_BUS` / `NN_TUBE`。每段文字稿均含中文对照与生词音标表。
 
-来源：01–36 来自 ELLLO（English Listening Lesson Library Online）；第 37 段来自 TfL 依《信息自由法 2000》公开的 iBus 报站音频（播音 Emma Hignett，标准英式 RP）；38–43 来自 ESL Fast《Taking the Bus》真人情景对话、tingroom 实用英语对话（明确的乘客↔司机）、ELLLO 真人访谈，并以 TfL iBus 真实报站原声作章节串场。真实车厢内乘客与司机的私密录音无公开合法版本，故 38–43 采用公开出版的真人录制对话，全部为真人或真实原声、非语音合成。 44–49 来自 Rail-Announcements 组织的 TfL 伦敦地铁广播 FOI 公开档案（tfl-piccadilly-line / tfl-bakerloo-line / tfl-central-line，播报 Julie Berry、Adrian Hieatt）、archive.org `waterloo-city`（Waterloo & City 线官方广播，Emma Clarke，CC0）、`MindTheGap_116`（Monument 站 2009 年真实站台实录，CC BY-NC 3.0），另有 ESL Fast 与 ESL Podcast 938 的真人地铁问路对话（美式，作听辨对照）。
+来源：01–36 来自 ELLLO（English Listening Lesson Library Online）；第 37 段来自 TfL 依《信息自由法 2000》公开的 iBus 报站音频（播音 Emma Hignett，标准英式 RP）；38–43 来自 ESL Fast《Taking the Bus》真人情景对话、tingroom 实用英语对话（明确的乘客↔司机）、ELLLO 真人访谈，并以 TfL iBus 真实报站原声作章节串场。真实车厢内乘客与司机的私密录音无公开合法版本，故 38–43 采用公开出版的真人录制对话，全部为真人或真实原声、非语音合成。 44–49 来自 Rail-Announcements 组织的 TfL 伦敦地铁广播 FOI 公开档案（tfl-piccadilly-line / tfl-bakerloo-line / tfl-central-line，播报 Julie Berry、Adrian Hieatt）、archive.org `waterloo-city`（Waterloo & City 线官方广播，Emma Clarke，CC0）、`MindTheGap_116`（Monument 站 2009 年真实站台实录，CC BY-NC 3.0），另有 ESL Fast 与 ESL Podcast 938 的真人地铁问路对话（美式，作听辨对照）。50–53 来自 YouTube @ieltsband8《IELTS Listening 雅思听力 | 2024第一套附答案》（2024-07-04），为频道上传的 2024 听力练习、非剑桥官方真题原盘；英文逐句稿由本地 ASR 转写并人工校对，版权归上传者及相关权利方，仅本地学习。
 - 音频：`materials/<档>/audio/NN_Sx.mp3`（64 kbps 单声道）
 - 文字稿：`materials/<档>/transcript/NN_Sx.txt`（含来源链接与中文对照）
 - 字幕：`materials/<档>/transcript/NN_Sx.srt`（01–36 **时间按约 150 词/分钟估算**；**37、38–43、44–49 按实际拼接位置逐句生成，片段起止精确到帧**，38–43 片段内部按句长比例分配，44–49 的长音频按语音转写时间戳分句）
 - 视频：`materials/<档>/video/NN_Sx.mkv`（内嵌字幕轨，标记 default + forced + language=eng）
-- 硬字幕：`materials/<档>/video/NN_Sx_hard.mkv`（字幕烧进画面，49 段各一份，任何播放器都显示，无需字幕设置）
+- 硬字幕：`materials/<档>/video/NN_Sx_hard.mkv`（字幕烧进画面，53 段各一份，任何播放器都显示，无需字幕设置）
 - 阅读版：`materials/read/<档>/NN_Sx.md`（Markdown 副本，供实时预览编辑器使用）
 - 清单：`materials/manifest.json`（机器可读，含 `level_dir` 字段）
 
@@ -138,6 +139,6 @@
 - **同目录同名副本**：`audio/` 下另有与 MP3 同名的 `.srt`（UTF-8 BOM）。PotPlayer 打开 `NN.mp3` 会自动外挂加载；VLC 播放纯 MP3 不渲染字幕，请改用 `video/` 的 `.mkv`。
 - **字幕不显示排查**：右键 → 字幕 → 显示字幕 / 选择字幕；F5 → 字幕 → 勾选「自动加载外挂字幕文件」并把编码设为 UTF-8；内嵌字幕不渲染时把字幕滤镜切为「内置字幕处理器」。
 - **零设置方案**：播 `video/NN_hard.mkv`，字幕已烧进画面，不依赖任何播放器字幕开关；该版本不含字幕轨，不会与画面叠出双份。
-- **网页播放器**：`materials/player.html`（仅本地，不上传），浏览器打开即可听音频 + 看同步字幕，49 段 1871 条字幕内嵌，支持倍速、单句循环、隐藏字幕盲听，完全不依赖桌面播放器。已内嵌 **1871 句逐句中文对照**与 **870 条生词（IPA 音标 / 词性 / 释义 / 例句）**：顶部「中文」按钮在显示 / 隐藏 / 模糊三态间切换（模糊态悬停才清晰），底部生词表随段落自动切换。界面可切换午夜蓝 / 墨绿 / 暖紫三套深色配色，课程下拉为自定义深色面板并支持搜索，不依赖系统原生下拉。
+- **网页播放器**：`materials/player.html`（仅本地，不上传），浏览器打开即可听音频 + 看同步字幕，53 段 2096 条字幕内嵌，支持倍速、单句循环、隐藏字幕盲听，完全不依赖桌面播放器。已内嵌 **2096 句逐句中文对照**与 **966 条生词（IPA 音标 / 词性 / 释义 / 例句）**：顶部「中文」按钮在显示 / 隐藏 / 模糊三态间切换（模糊态悬停才清晰），底部生词表随段落自动切换。界面可切换午夜蓝 / 墨绿 / 暖紫三套深色配色，课程下拉为自定义深色面板并支持搜索，不依赖系统原生下拉。
 
 若发现某句时间明显偏移，以 `.txt` 文字稿为准，不要据此怀疑自己的听力。

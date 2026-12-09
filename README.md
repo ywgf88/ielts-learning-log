@@ -35,6 +35,8 @@
 
 全部音频 184–280 秒，符合 3–5 分钟的要求。文件位于 `materials/audio/`，字幕位于 `materials/transcript/`，机器可读清单在 `materials/manifest.json`。
 
+若用 VLC 播放：纯 MP3 不会渲染字幕，请改用 `materials/video/` 下的同名 `.mkv`（已内嵌默认字幕轨，打开即显示，音频与原始 MP3 一致）。
+
 ## 目录
 
 - `HOW-TO-STUDY.md` 学习方法：三遍精听、影子跟读、单词记忆规则
@@ -44,7 +46,7 @@
 - `templates/` 日志模板、单词总表 `vocabulary.csv`
 - `reference/resources.md` 15 段材料清单与补充在线资源
 - `reference/ielts-listening.md` 雅思听力题型、评分与常见陷阱
-- `materials/` 音频、文字稿、SRT 字幕、清单
+- `materials/` 音频、文字稿、SRT 字幕、带内嵌字幕的 MKV、清单
 - `scripts/new_log.py` 一键生成当天日志（可选）
 
 ## 单词量目标

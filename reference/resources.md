@@ -1,20 +1,21 @@
 # 资源清单
 
-## 一、本地材料（37 段，183–292 秒）
+## 一、本地材料（43 段，183–294 秒）
 
-> 材料全部只在本机 `materials/`，不会上传 GitHub。01–36 按难度分四档，建议学习顺序 A2 → B1 → B2 → C1；第 37 段为真实语料，单独成档。
+> 材料全部只在本机 `materials/`，不会上传 GitHub。01–36 按难度分四档，建议学习顺序 A2 → B1 → B2 → C1；第 37 段为真实报站原声，38–43 为「伦敦公交 · 真人对话」专题，均单独成档。
 > - `materials/A2/`（5 段）：高初级，慢速日常对话，最基础的入门层
 > - `materials/B1/`（9 段）：初中级生活对话，语速与句式平缓
 > - `materials/B2/`（10 段）：中级场景独白与讨论
 > - `materials/C1/`（12 段）：进阶，主题贴近雅思 Part 3/4 抽象讨论
 > - `materials/LondonBus/`（1 段）：**真实伦敦公交报站原声**，不计入难度递进
+> - `materials/BusTalk/`（6 段）：**真人录制公交情景对话**（乘客↔司机 / 售票员 / 乘客之间）+ TfL 真实报站串场，38–43，A2–B1，不计入难度递进
 >
 > 每档目录内各有 `audio/`、`transcript/`、`video/` 三个子目录，文件名保持 `NN_Sx`。每段文字稿均含中文对照与生词音标表。
 
-来源：01–36 来自 ELLLO（English Listening Lesson Library Online）；第 37 段来自 TfL 依《信息自由法 2000》公开的 iBus 报站音频（播音 Emma Hignett，标准英式 RP），由 131 个真实碎片拼成，版权归 TfL，仅供个人学习。每段含（路径以各档目录为基准）：
+来源：01–36 来自 ELLLO（English Listening Lesson Library Online）；第 37 段来自 TfL 依《信息自由法 2000》公开的 iBus 报站音频（播音 Emma Hignett，标准英式 RP）；38–43 来自 ESL Fast《Taking the Bus》真人情景对话、tingroom 实用英语对话（明确的乘客↔司机）、ELLLO 真人访谈，并以 TfL iBus 真实报站原声作章节串场。真实车厢内乘客与司机的私密录音无公开合法版本，故 38–43 采用公开出版的真人录制对话，全部为真人或真实原声、非语音合成。
 - 音频：`materials/<档>/audio/NN_Sx.mp3`（64 kbps 单声道）
 - 文字稿：`materials/<档>/transcript/NN_Sx.txt`（含来源链接与中文对照）
-- 字幕：`materials/<档>/transcript/NN_Sx.srt`（01–36 **时间为按语速估算**，精确内容以 `.txt` 为准；**37 段按实际拼接位置逐句生成，精确到帧**）
+- 字幕：`materials/<档>/transcript/NN_Sx.srt`（01–36 **时间按约 150 词/分钟估算**；**37、38–43 按实际拼接位置逐句生成，片段起止精确到帧**，38–43 片段内部按句长比例分配）
 - 视频：`materials/<档>/video/NN_Sx.mkv`（内嵌默认字幕轨，VLC 打开即显示）
 - 阅读版：`materials/read/<档>/NN_Sx.md`（Markdown 副本，供实时预览编辑器使用）
 - 清单：`materials/manifest.json`（机器可读，含 `level_dir` 字段）
@@ -58,6 +59,12 @@
 | 35 | Likes and Favorites | 232s | A2 | S1 喜好对话 | 食物/电影/季节 | `A2/35_S1` |
 | 36 | Daily Routines | 284s | A2 | S1 日常对话 | 作息/家务 | `A2/36_S1` |
 | 37 | London Bus Announcements (TfL iBus) | 292s | Real | S2 交通广播 | 伦敦公交报站/英式 RP | `LondonBus/37_BUS` |
+| 38 | 上车问线路 · Boarding & Asking the Route | 269s | A2-B1 | S1 交通对话 | 问线路/方向/下车站 | `BusTalk/38_BUS` |
+| 39 | 买票与车费 · Fares & Passes | 291s | A2-B1 | S1 交通对话 | 买票/通票/学生优惠 | `BusTalk/39_BUS` |
+| 40 | 到站与换乘 · Getting Off & Transfers | 257s | A2-B1 | S1 交通对话 | 下车站/换乘/按铃 | `BusTalk/40_BUS` |
+| 41 | 意外状况 · Wrong Bus & Delays | 294s | A2-B1 | S1 交通对话 | 晚点/上错车/乘客↔司机 | `BusTalk/41_BUS` |
+| 42 | 车上闲聊与地标站名 · Small Talk & Stops | 244s | A2-B1 | S2 交通广播 | 真人对话+真实地标报站 | `BusTalk/42_BUS` |
+| 43 | 伦敦双层巴士真人访谈 · Real Voices | 220s | A2-B1 | S2 访谈 | 英音真人访谈/文化背景 | `BusTalk/43_BUS` |
 
 **场景映射依据**：S1 = 日常生活服务对话；S2 = 社会场景独白；S3 = 教育/培训场景多方讨论；S4 = 学术话题独白。本仓库材料是按场景**近似归类**用于训练，并非真题。
 
@@ -100,6 +107,7 @@
 35. https://elllo.org/english/1451/1451-AimeeTodd-Favorites.htm
 36. https://elllo.org/english/1451/1452-AimeeTodd-Routines.htm
 37. https://github.com/Rail-Announcements/tfl-ibus-announcements （TfL FOI 公开页：https://tfl.gov.uk/corporate/transparency/freedom-of-information/foi-request-detail?referenceId=FOI-0371-2324）
+38–43. https://www.eslfast.com/robot/bus.htm （ESL Fast《Taking the Bus》15 课真人对话） / https://tingroom.com/ （实用英语对话 36、42：乘客↔司机） / https://elllo.org/ （真人访谈） / https://github.com/Rail-Announcements/tfl-ibus-announcements （TfL iBus 真实报站串场）
 
 ## 二、补充在线资源（完成 28 天后使用）
 
@@ -115,7 +123,7 @@
 
 ## 三、SRT 字幕说明
 
-`.srt` 文件的**文本内容来自课程原文字稿**，但**时间轴是按约 150 词/分钟估算**生成的，并非逐字转写对齐。用途：
+01–36 的 `.srt` **文本内容来自课程原文字稿**，但**时间轴是按约 150 词/分钟估算**生成的，并非逐字转写对齐。37 与 38–43 则由短音频片段按实际时长拼接，SRT 片段起止精确到帧。用途：
 - 在 VLC / PotPlayer 等播放器中加载，边听边看。
 - 做逐句听写时快速定位段落。
 

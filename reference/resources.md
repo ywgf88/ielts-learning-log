@@ -1,20 +1,22 @@
 # 资源清单
 
-## 一、本地材料（36 段，183–284 秒）
+## 一、本地材料（37 段，183–292 秒）
 
-> 材料全部只在本机 `materials/`，**按难度分四档目录存放**，不会上传 GitHub。建议学习顺序 A2 → B1 → B2 → C1。
+> 材料全部只在本机 `materials/`，不会上传 GitHub。01–36 按难度分四档，建议学习顺序 A2 → B1 → B2 → C1；第 37 段为真实语料，单独成档。
 > - `materials/A2/`（5 段）：高初级，慢速日常对话，最基础的入门层
 > - `materials/B1/`（9 段）：初中级生活对话，语速与句式平缓
 > - `materials/B2/`（10 段）：中级场景独白与讨论
 > - `materials/C1/`（12 段）：进阶，主题贴近雅思 Part 3/4 抽象讨论
+> - `materials/LondonBus/`（1 段）：**真实伦敦公交报站原声**，不计入难度递进
 >
 > 每档目录内各有 `audio/`、`transcript/`、`video/` 三个子目录，文件名保持 `NN_Sx`。每段文字稿均含中文对照与生词音标表。
 
-来源：ELLLO（English Listening Lesson Library Online）。每段含（以下路径以难度目录为基准）：
-- 音频：`materials/<难度>/audio/NN_Sx.mp3`（64 kbps 单声道）
-- 文字稿：`materials/<难度>/transcript/NN_Sx.txt`（含来源链接与中文对照）
-- 字幕：`materials/<难度>/transcript/NN_Sx.srt`（**时间为按语速估算**；精确内容以 `.txt` 为准）
-- 视频：`materials/<难度>/video/NN_Sx.mkv`（内嵌默认字幕轨，VLC 打开即显示）
+来源：01–36 来自 ELLLO（English Listening Lesson Library Online）；第 37 段来自 TfL 依《信息自由法 2000》公开的 iBus 报站音频（播音 Emma Hignett，标准英式 RP），由 131 个真实碎片拼成，版权归 TfL，仅供个人学习。每段含（路径以各档目录为基准）：
+- 音频：`materials/<档>/audio/NN_Sx.mp3`（64 kbps 单声道）
+- 文字稿：`materials/<档>/transcript/NN_Sx.txt`（含来源链接与中文对照）
+- 字幕：`materials/<档>/transcript/NN_Sx.srt`（01–36 **时间为按语速估算**，精确内容以 `.txt` 为准；**37 段按实际拼接位置逐句生成，精确到帧**）
+- 视频：`materials/<档>/video/NN_Sx.mkv`（内嵌默认字幕轨，VLC 打开即显示）
+- 阅读版：`materials/read/<档>/NN_Sx.md`（Markdown 副本，供实时预览编辑器使用）
 - 清单：`materials/manifest.json`（机器可读，含 `level_dir` 字段）
 
 | # | 标题 | 时长 | 难度 | IELTS 场景 | 话题 | 本地文件 |
@@ -55,6 +57,7 @@
 | 34 | Health and Fruits | 228s | A2 | S2 饮食对话 | 水果/烹饪 | `A2/34_S2` |
 | 35 | Likes and Favorites | 232s | A2 | S1 喜好对话 | 食物/电影/季节 | `A2/35_S1` |
 | 36 | Daily Routines | 284s | A2 | S1 日常对话 | 作息/家务 | `A2/36_S1` |
+| 37 | London Bus Announcements (TfL iBus) | 292s | Real | S2 交通广播 | 伦敦公交报站/英式 RP | `LondonBus/37_BUS` |
 
 **场景映射依据**：S1 = 日常生活服务对话；S2 = 社会场景独白；S3 = 教育/培训场景多方讨论；S4 = 学术话题独白。本仓库材料是按场景**近似归类**用于训练，并非真题。
 
@@ -96,6 +99,7 @@
 34. https://elllo.org/english/1401/1445-MegTodd-Health-Fruits.htm
 35. https://elllo.org/english/1451/1451-AimeeTodd-Favorites.htm
 36. https://elllo.org/english/1451/1452-AimeeTodd-Routines.htm
+37. https://github.com/Rail-Announcements/tfl-ibus-announcements （TfL FOI 公开页：https://tfl.gov.uk/corporate/transparency/freedom-of-information/foi-request-detail?referenceId=FOI-0371-2324）
 
 ## 二、补充在线资源（完成 28 天后使用）
 

@@ -1,8 +1,9 @@
 # 资源清单
 
-## 一、本地材料（31 段，183–282 秒）
+## 一、本地材料（36 段，183–284 秒）
 
-> 材料全部只在本机 `materials/`，**按难度分三档目录存放**，不会上传 GitHub。建议学习顺序 B1 → B2 → C1。
+> 材料全部只在本机 `materials/`，**按难度分四档目录存放**，不会上传 GitHub。建议学习顺序 A2 → B1 → B2 → C1。
+> - `materials/A2/`（5 段）：高初级，慢速日常对话，最基础的入门层
 > - `materials/B1/`（9 段）：初中级生活对话，语速与句式平缓
 > - `materials/B2/`（10 段）：中级场景独白与讨论
 > - `materials/C1/`（12 段）：进阶，主题贴近雅思 Part 3/4 抽象讨论
@@ -49,6 +50,11 @@
 | 29 | Sleeping Patterns | 238s | B1 | S4 健康对话 | 睡眠习惯 | `B1/29_S4` |
 | 30 | Tips for Sri Lanka | 239s | B1 | S2 景点介绍 | 斯里兰卡/佛牙节 | `B1/30_S2` |
 | 31 | 20 Years Abroad | 248s | B1 | S3 经历访谈 | 海外生活 | `B1/31_S3` |
+| 32 | Tips for Portugal | 196s | A2 | S2 旅行建议 | 葡萄牙/度假 | `A2/32_S2` |
+| 33 | Health and Vegetables | 210s | A2 | S2 饮食对话 | 蔬菜/健康 | `A2/33_S2` |
+| 34 | Health and Fruits | 228s | A2 | S2 饮食对话 | 水果/烹饪 | `A2/34_S2` |
+| 35 | Likes and Favorites | 232s | A2 | S1 喜好对话 | 食物/电影/季节 | `A2/35_S1` |
+| 36 | Daily Routines | 284s | A2 | S1 日常对话 | 作息/家务 | `A2/36_S1` |
 
 **场景映射依据**：S1 = 日常生活服务对话；S2 = 社会场景独白；S3 = 教育/培训场景多方讨论；S4 = 学术话题独白。本仓库材料是按场景**近似归类**用于训练，并非真题。
 
@@ -85,6 +91,11 @@
 29. https://elllo.org/english/1351/T1373-SarahTodd-01-Sleep.htm
 30. https://elllo.org/english/1401/1439-Nadu-SriLanka.htm
 31. https://elllo.org/english/1401/1406-MegTodd-Travel-Thailand.htm
+32. https://elllo.org/english/1301/T1304-Ana-PortugalTips.htm
+33. https://elllo.org/english/1401/1446-MegTodd-Health-Vegetables.htm
+34. https://elllo.org/english/1401/1445-MegTodd-Health-Fruits.htm
+35. https://elllo.org/english/1451/1451-AimeeTodd-Favorites.htm
+36. https://elllo.org/english/1451/1452-AimeeTodd-Routines.htm
 
 ## 二、补充在线资源（完成 28 天后使用）
 

@@ -1,0 +1,67 @@
+# 资源清单
+
+## 一、本地材料（15 段，184–280 秒）
+
+来源：ELLLO（English Listening Lesson Library Online）。每段含：
+- 音频：`materials/audio/NN_Sx.mp3`（64 kbps 单声道，便于仓库存放）
+- 文字稿：`materials/transcript/NN_Sx.txt`（含来源链接与原文）
+- 字幕：`materials/transcript/NN_Sx.srt`（**时间为按语速估算**，供播放器加载；精确内容以 `.txt` 为准）
+- 清单：`materials/manifest.json`（机器可读）
+
+| # | 标题 | 时长 | 难度 | IELTS 场景 | 话题 | 本地文件 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Hotel for Her | 187s | B2 | S1 服务对话 | 住宿/酒店 | `01_S1` |
+| 02 | Wedding Review | 215s | B2 | S1 叙事对话 | 活动筹备 | `02_S1` |
+| 03 | Mega Cities | 243s | B1 | S2 社会独白 | 城市/社会 | `03_S2` |
+| 04 | New York Tips | 189s | B2 | S2 建议独白 | 城市/旅游 | `04_S2` |
+| 05 | Life Without Cars | 218s | B2 | S2 观点独白 | 交通/环保 | `05_S2` |
+| 06 | Best Teacher | 240s | B2 | S3 教育讨论 | 教育/教师 | `06_S3` |
+| 07 | Students by Age | 246s | B2 | S3 对比讨论 | 教育/学习 | `07_S3` |
+| 08 | Outsourcing | 242s | C1 | S3 职场讨论 | 商业/职场 | `08_S3` |
+| 09 | Robots and AI | 257s | B2 | S4 学术独白 | 科技/AI | `09_S4` |
+| 10 | Technology Today | 270s | B2 | S4 学术独白 | 科技 | `10_S4` |
+| 11 | Climate Choice | 184s | C1 | S4 学术独白 | 环境/气候 | `11_S4` |
+| 12 | Mental Health Matters | 280s | C1 | S4 学术独白 | 健康 | `12_S4` |
+| 13 | The Cost of Living | 248s | C1 | S4 学术独白 | 经济/生活 | `13_S4` |
+| 14 | Zen Life | 242s | B2 | S2 访谈 | 心理/健康 | `14_S2` |
+| 15 | Meditation | 217s | B2 | S4 科普独白 | 心理/健康 | `15_S4` |
+
+**场景映射依据**：S1 = 日常生活服务对话；S2 = 社会场景独白；S3 = 教育/培训场景多方讨论；S4 = 学术话题独白。本仓库材料是按场景**近似归类**用于训练，并非真题。
+
+### 在线原页
+
+1. https://elllo.org/english/1201/1236-Erina-Hotel.htm
+2. https://elllo.org/english/1201/1214-Nathan-Wedding.htm
+3. https://elllo.org/english/1351/T1361-MW-MegaCityPeople.htm
+4. https://elllo.org/english/1351/T1363-Warren-NewYork.htm
+5. https://elllo.org/english/1301/T1340-Jeremy-Car.htm
+6. https://elllo.org/english/1301/T1330-Abidemi-BestTeacher.htm
+7. https://elllo.org/english/1401/1443-Katie-AgeStudents.htm
+8. https://elllo.org/english/1201/1245-Todd-Outsource.htm
+9. https://elllo.org/english/1501/1532-Patricia-AI-Robots.htm
+10. https://elllo.org/english/1501/1531-Patricia-Technology.htm
+11. https://elllo.org/english/1301/T1311-amy-climate-choice.htm
+12. https://elllo.org/english/1501/1529-Tahia-UK-Mental-Health.htm
+13. https://elllo.org/english/1301/T1326-Dan-LivingCosts.htm
+14. https://elllo.org/english/1501/1527-mark-zen.htm
+15. https://elllo.org/english/1501/1528-mark-meditation.htm
+
+## 二、补充在线资源（完成 28 天后使用）
+
+| 资源 | 网址 | 特点 |
+| --- | --- | --- |
+| ELLLO 全站 | https://www.elllo.org/ | 3000+ 节课，按 A1–C1 分级，大多 3–5 分钟，带文字稿与测验 |
+| BBC Learning English | https://www.bbc.co.uk/learningenglish/ | 6 Minute English 等栏目，有音频与文字稿 |
+| British Council LearnEnglish | https://learnenglish.britishcouncil.org/ | 官方英语学习平台，含听力练习与测验 |
+| IELTS 官方 | https://www.ielts.org/ | 考试结构、评分标准、官方样题 |
+| IELTS Liz（免费听力练习） | https://ieltsliz.com/ielts-listening-practice-tests/ | 免费模拟题与技巧讲解 |
+
+> 版权提示：剑桥雅思真题音频与文字稿受版权保护，本仓库未收录。请以官方渠道购买正版资料。
+
+## 三、SRT 字幕说明
+
+`.srt` 文件的**文本内容来自课程原文字稿**，但**时间轴是按约 150 词/分钟估算**生成的，并非逐字转写对齐。用途：
+- 在 VLC / PotPlayer 等播放器中加载，边听边看。
+- 做逐句听写时快速定位段落。
+
+若发现某句时间明显偏移，以 `.txt` 文字稿为准，不要据此怀疑自己的听力。

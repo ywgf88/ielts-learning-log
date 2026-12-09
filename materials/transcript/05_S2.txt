@@ -1,17 +1,71 @@
 # 05 | Life Without Cars
 来源: https://elllo.org/english/1301/T1340-Jeremy-Car.htm
 音频: audio/05_S2.mp3
-时长: 218 秒 | 难度: B2 |  IELTS 对应: S2 | 话题: 交通/环保
+时长: 218 秒 | 难度: B2 | IELTS 对应: S2 | 话题: 交通/环保
 
-Abidemi: So Jeremy, you don’t have a car now but you had a car when you were younger. How do you find that?
-Jeremy: Well, I mean, the reason I don’t have a car now is because of money. I can’t afford a car at this point. But it’s been many years since I actually owned a car. And I’ve gotten really used to taking public transit. And when you don’t have a car for several years, you just get used to it and then I can sort of justify it to myself saying, “Well, I’m doing my part for the environment. I’m not emitting all those emissions onto the atmosphere, so this is small, small part for the world.”
-But then when I think about how I can’t take a road trip up into the mountains or go to the ocean or just enjoy my freedom, or I can’t have 15 minutes where I get to listen to my own music and sing along in the car or just have that time to spend to myself, I really, really miss it, honestly. Some of my best times from my youth were actually just driving around with my friends. And I don’t get that anymore. And even just to go out and pick something up from the supermarket on a rainy day, I don’t have that convenience anymore. I mean, it’s not the worst in the world not having a car but sometimes, I really, really miss it.
-What about you, Abidemi? I know you have transit—or you have transportation now. How do you enjoy that?
-Abidemi: That’s true. I think my story is the opposite of yours actually, Jeremy. For the longest time, I didn’t have a car or transportation. All I had was my bike or walking everywhere. And although I enjoyed that, I envied my friends who had cars and could just take off at any moment, go wherever they wanted to. Now I have a scooter and I absolutely love it. I would prefer a car on some days, it’s true, on those days or when it’s really cold and I need the heat of a car. But the convenience of having my scooter and the fact that it’s so cheap. I can go anywhere, anytime. I don’t have to look for parking. The parking is free. I can leave it on the side the road somewhere and find it there and don’t have to pay for parking. Yeah, I really enjoy that.
-And it just feels cooler. I think wherever I live, wherever I go now, I would—even if I do buy a car someday, I would always want to have a scooter or a motorbike because it's just something—I don’t know, exciting.
-Jeremy: As a scooter driver though, do you ever feel intimidated by the cars on the road? I mean, is it dangerous do you think driving a scooter around?
-Abidemi: That is a very good question. It’s true. When you talk about road rage, people being—road rage is one thing when it’s car versus car. But when you’re on a scooter and you can’t go as fast as the other drivers, and they are behind you. Although, they’re very polite, sometimes, they don’t honk but you can feel them coming behind you.
-So I try to drive as close to the edge as possible. At times, I just had to pull over because I don’t want you to hit me. I know you want to get to where you want to go and you’re faster than me. So I just pull to the side, let the car pass and just go my way. So it’s true. It is safety. You have to be really safe and conscientious and just have to pay attention to what you’re doing.
-Jeremy: Sounds like you have the right attitude as a scooter driver.
-Abidemi: I try. I try. I want to be safe.
-Jeremy: Yeah.
+---
+
+## 生词与词组（含音标）
+
+| 词 / 词组 | 音标 (IPA) | 词性 | 中文释义 | 例句 |
+| --- | --- | --- | --- | --- |
+| afford | /əˈfɔːd/ | v. | 负担得起 | can't afford a car 买不起车 |
+| at this point | /æt ðɪs pɔɪnt/ | phr. | 目前，现阶段 | at this point 就目前而言 |
+| public transit | /ˈpʌblɪk ˈtrænzɪt/ | n. | 公共交通 | taking public transit 乘坐公共交通 |
+| justify | /ˈdʒʌstɪfaɪ/ | v. | 证明……合理 | justify it to myself 说服自己这是合理的 |
+| do my part | /duː maɪ pɑːt/ | phr. | 尽自己的一份力 | doing my part for the environment 为环保尽一份力 |
+| emit | /iˈmɪt/ | v. | 排放（气体等） | emitting emissions 排放废气 |
+| atmosphere | /ˈætməsfɪə(r)/ | n. | 大气；气氛 | onto the atmosphere 排到大气中 |
+| road trip | /rəʊd trɪp/ | n. | 自驾旅行 | take a road trip up into the mountains 开车进山旅行 |
+| sing along | /sɪŋ əˈlɒŋ/ | phr. | 跟着唱 | sing along in the car 在车里跟着唱 |
+| convenience | /kənˈviːniəns/ | n. | 便利，方便 | that convenience 那份便利 |
+| opposite | /ˈɒpəzɪt/ | adj. | 相反的 | the opposite of yours 和你相反 |
+| envy | /ˈenvi/ | v. | 羡慕 | envied my friends 羡慕我的朋友们 |
+| take off | /teɪk ɒf/ | phr. | 立刻出发；起飞 | take off at any moment 随时出发 |
+| scooter | /ˈskuːtə(r)/ | n. | 小型摩托车，踏板车 | I have a scooter 我有一辆小摩托 |
+| look for parking | /lʊk fɔː ˈpɑːkɪŋ/ | phr. | 找停车位 | don't have to look for parking 不用找停车位 |
+| feel intimidated | /fiːl ɪnˈtɪmɪdeɪtɪd/ | phr. | 感到受威胁、发怵 | feel intimidated by the cars 被汽车吓到 |
+| road rage | /rəʊd reɪdʒ/ | n. | 路怒 | talk about road rage 说起路怒 |
+| honk | /hɒŋk/ | v. | 按喇叭 | they don't honk 他们不按喇叭 |
+| pull over | /pʊl ˈəʊvə(r)/ | phr. | 靠边停车 | pull to the side 靠到路边 |
+| conscientious | /ˌkɒnʃiˈenʃəs/ | adj. | 认真负责的，细心的 | be really safe and conscientious 既安全又用心 |
+
+---
+
+## 双语对照
+
+**Abidemi:** So Jeremy, you don't have a car now but you had a car when you were younger. How do you find that?
+**阿比德米：** 杰里米，你现在没车，但年轻时有车。你觉得这种变化怎么样？
+
+**Jeremy:** Well, I mean, the reason I don't have a car now is because of money. I can't afford a car at this point. But it's been many years since I actually owned a car. And I've gotten really used to taking public transit. And when you don't have a car for several years, you just get used to it and then I can sort of justify it to myself saying, "Well, I'm doing my part for the environment. I'm not emitting all those emissions onto the atmosphere, so this is small, small part for the world."
+**杰里米：** 嗯，我现在的没车原因是钱。目前我买不起车。不过我已经很多年没有车了，也已经很习惯坐公共交通。当你好几年没车，就会习惯了，然后我还能这样说服自己："嗯，我在为环保尽一份力。我没有把那些尾气排到大气里，所以这是为世界做的一点点小事。"
+
+**Jeremy:** But then when I think about how I can't take a road trip up into the mountains or go to the ocean or just enjoy my freedom, or I can't have 15 minutes where I get to listen to my own music and sing along in the car or just have that time to spend to myself, I really, really miss it, honestly. Some of my best times from my youth were actually just driving around with my friends. And I don't get that anymore. And even just to go out and pick something up from the supermarket on a rainy day, I don't have that convenience anymore. I mean, it's not the worst in the world not having a car but sometimes, I really, really miss it.
+**杰里米：** 但一想到我没法开车去山里自驾、去海边，或者只是享受那份自由；没法有 15 分钟在车里听自己的音乐、跟着唱，或者只是拥有属于自己的时间——老实说，我真的很想很想车。我年轻时一些最美好的时光，其实就是和朋友开车四处兜风。现在那种感觉没有了。甚至下雨天出门去超市买点东西，也没有那份便利了。我是说，没车也不是天底下最糟的事，但有时候我真的很想很想有车。
+
+**Jeremy:** What about you, Abidemi? I know you have transit—or you have transportation now. How do you enjoy that?
+**杰里米：** 你呢，阿比德米？我知道你现在有公共交通——或者说有代步工具了。你觉得怎么样？
+
+**Abidemi:** That's true. I think my story is the opposite of yours actually, Jeremy. For the longest time, I didn't have a car or transportation. All I had was my bike or walking everywhere. And although I enjoyed that, I envied my friends who had cars and could just take off at any moment, go wherever they wanted to. Now I have a scooter and I absolutely love it. I would prefer a car on some days, it's true, on those days or when it's really cold and I need the heat of a car. But the convenience of having my scooter and the fact that it's so cheap. I can go anywhere, anytime. I don't have to look for parking. The parking is free. I can leave it on the side the road somewhere and find it there and don't have to pay for parking. Yeah, I really enjoy that.
+**阿比德米：** 没错。其实我的故事和你正好相反，杰里米。很长一段时间里，我既没车也没别的代步工具，只有自行车，或者到处走路。虽然我也挺喜欢那样，但我羡慕有车的朋友，他们随时都能出发，想去哪儿就去哪儿。现在我有一辆小摩托，我特别喜欢它。说实话，有些日子我更想要汽车，比如天特别冷、需要汽车里的暖气的时候。但小摩托带来的便利，还有它特别便宜这点——我可以随时去任何地方，不用找停车位，停车是免费的。我可以把它停在路边某处，回来还在那儿，也不用付停车费。是啊，我真的很享受这些。
+
+**Abidemi:** And it just feels cooler. I think wherever I live, wherever I go now, I would—even if I do buy a car someday, I would always want to have a scooter or a motorbike because it's just something—I don't know, exciting.
+**阿比德米：** 而且骑它就感觉更酷。我想无论我住在哪里、去哪里，即便将来真的买了车，我也会想再有一辆小摩托或摩托车，因为那就是——我也说不清，就是让人兴奋。
+
+**Jeremy:** As a scooter driver though, do you ever feel intimidated by the cars on the road? I mean, is it dangerous do you think driving a scooter around?
+**杰里米：** 不过作为骑小摩托的人，你会被路上的汽车吓到吗？我是说，你觉得骑着它到处走危险吗？
+
+**Abidemi:** That is a very good question. It's true. When you talk about road rage, people being—road rage is one thing when it's car versus car. But when you're on a scooter and you can't go as fast as the other drivers, and they are behind you. Although, they're very polite, sometimes, they don't honk but you can feel them coming behind you.
+**阿比德米：** 这个问题问得很好。确实是这样。说到路怒——车与车之间的路怒是一回事。但当你骑着小摩托，没法像其他司机开得那么快，而他们就在你身后。虽然他们很有礼貌，有时不按喇叭，但你能感觉到他们从后面逼近。
+
+**Abidemi:** So I try to drive as close to the edge as possible. At times, I just had to pull over because I don't want you to hit me. I know you want to get to where you want to go and you're faster than me. So I just pull to the side, let the car pass and just go my way. So it's true. It is safety. You have to be really safe and conscientious and just have to pay attention to what you're doing.
+**阿比德米：** 所以我尽量贴着路边骑。有时候我不得不靠边停下，因为我可不想被你撞到。我知道你想赶到目的地，也比我快。所以我就靠到一边，让车过去，然后继续走我的路。所以没错，安全确实是个问题。你必须非常注意安全、非常用心，专注在自己正在做的事上。
+
+**Jeremy:** Sounds like you have the right attitude as a scooter driver.
+**杰里米：** 听起来作为骑手，你的态度很对。
+
+**Abidemi:** I try. I try. I want to be safe.
+**阿比德米：** 我努力，我努力。我想平平安安的。
+
+**Jeremy:** Yeah.
+**杰里米：** 嗯。

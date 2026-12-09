@@ -1,25 +1,96 @@
 # 08 | Outsourcing
 来源: https://elllo.org/english/1201/1245-Todd-Outsource.htm
 音频: audio/08_S3.mp3
-时长: 242 秒 | 难度: C1 |  IELTS 对应: S3 | 话题: 商业/职场
+时长: 242 秒 | 难度: C1 | IELTS 对应: S3 | 话题: 商业/职场
 
-Julia: Hey Todd, just talking about your website. Do you do everything on that site, all the recordings, the editing, everything?
-Todd: I used to. Yeah, I think up till the first, for the first six years I did everything. I did, I would record the audio that's step one. And then I would edit the audio and then I would transcribe it and then after I would transcribe it, I would write the quiz and then I would find photos for the audio and then I would make the multimedia which was usually Flash, then I would organise it and upload it on to a web server. So, yeah, I used to do everything.
-Julia: Ah, you're multi-skilled.
-Todd: Yeah, well I learned from it. I learned how to do a little of everything so it was good. But now I actually outsource a lot.
-Julia: What does that mean? You have other people do those parts for you?
-Todd: Yeah. Like usually I have now around six to seven people around the world that help me out. So I just find people, like digital assistants online, and they specialize in one thing and then I hire them through different agencies and then they do the work for me. So it's great.
-Julia: And how do you choose who you are going to use for those tasks?
-Todd: Well usually what you do is you post a job on a site, you place a bid or you just post a job and then different contractors post a bid and you can look at their experience and then if you find somebody that's say an audio editor or a transcriptionist or a photo editor then you hire them and you could either pay them one set fee for like one job or you can pay them by the hour and I usually pay people by the hour. So like right now I have a transcriptionist who works from Spain, she's a retired secretary and she does all the transcriptions for me now so there's fewer mistakes. There's a student in America who's Chinese who finds my images and she crops them now. It's like a part time job. There's a guy in India who edits a lot of my audio now so he's a professional sound engineer.
-Julia: Wow.
-Todd: Yeah, and I send him the audio and he does that.
-Julia: So these people are all working like freelancers in their specific field?
-Todd: Yeah, usually what they do is they are professional and maybe they moonlight at night, they do a little extra work or in some cases they just have a part time job and they want to make a little extra money working online or it's their career actually and they work for many people so they'll cobble together many contracts with different people. Like for example the transcriptionist, I know that she does transcription work for five or six contractors or companies so she's always busy. And actually everybody who works for me has contracted work with other people, so yeah, so it's great.
-Julia: And you have direct contact with these people or do you just deal with them via the agencies?
-Todd: You can. Well it's an online agency. I use a company called oDesk and I also use another company called Freelancer and they can contact me through there. They usually don't like you to email directly but usually you have to give them your email and then sometimes they email me and we just, you know, contact back and forth. And it's great, we have, we use DropBox so DropBox is a service where we can all share the same folder so we can just share files online and they do whatever work I need done and that's it.
-Julia: Wow, it sounds great.
-Todd: Yeah.
-Julia: Convenient.
-Todd: Yeah, it's great.
-Julia: Are you always happy with the quality of the work you get then?
-Todd: Usually most people are really good. I mean sometimes you get contractors that aren't the best but yeah it's good. And you know the thing is it doesn't cost that much money. You know you might have let's say somebody does ten hours of work one week and you know they make ten dollars an hour, I mean in some countries that's a lot of money, that's pretty good money so they get a pretty decent wage and you get really good value for your money and it's a real big help for me. I can do more with the website by outsourcing it.
+---
+
+## 生词与词组（含音标）
+
+| 词 / 词组 | 音标 (IPA) | 词性 | 中文释义 | 例句 |
+| --- | --- | --- | --- | --- |
+| record | /rɪˈkɔːd/ | v. | 录制 | record the audio 录制音频 |
+| transcribe | /trænˈskraɪb/ | v. | 转录，誊写 | transcribe it 把它转成文字 |
+| multimedia | /ˌmʌltiˈmiːdiə/ | n. | 多媒体 | make the multimedia 制作多媒体内容 |
+| upload | /ˌʌpˈləʊd/ | v. | 上传 | upload it onto a web server 上传到网络服务器 |
+| multi-skilled | /ˌmʌltiˈskɪld/ | adj. | 多技能的，一专多能的 | you're multi-skilled 你会很多技能 |
+| outsource | /ˈaʊtsɔːs/ | v. | 外包 | I outsource a lot 我把很多活外包出去 |
+| digital assistant | /ˈdɪdʒɪtl əˈsɪstənt/ | n. | 数字助理 | digital assistants online 网上的数字助理 |
+| specialize in | /ˈspeʃəlaɪz ɪn/ | phr. | 专攻，专门从事 | they specialize in one thing 他们各专一项 |
+| agency | /ˈeɪdʒənsi/ | n. | 代理机构 | hire them through agencies 通过中介雇佣他们 |
+| place a bid | /pleɪs ə bɪd/ | phr. | 出价，投标 | contractors post a bid 承包商出价 |
+| contractor | /kənˈtræktə(r)/ | n. | 承包商，合同工 | different contractors 不同的承包商 |
+| transcriptionist | /trænˈskrɪpʃənɪst/ | n. | 转录员 | an audio editor or a transcriptionist 音频编辑或转录员 |
+| by the hour | /baɪ ði ˈaʊə(r)/ | phr. | 按小时计费 | pay them by the hour 按小时付他们钱 |
+| retired secretary | /rɪˈtaɪəd ˈsekrətri/ | n. | 退休秘书 | she's a retired secretary 她是位退休秘书 |
+| freelancer | /ˈfriːlænsə(r)/ | n. | 自由职业者 | working like freelancers 像自由职业者那样工作 |
+| moonlight | /ˈmuːnlaɪt/ | v. | 兼职，搞副业 | they moonlight at night 他们晚上做兼职 |
+| cobble together | /ˈkɒbl təˈɡeðə(r)/ | phr. | 拼凑，凑合 | cobble together many contracts 拼凑多份合同 |
+| back and forth | /bæk ənd fɔːθ/ | phr. | 来来回回，反复 | contact back and forth 来回联系 |
+| share files | /ʃeə faɪlz/ | phr. | 共享文件 | share files online 在线共享文件 |
+| decent wage | /ˈdiːsnt weɪdʒ/ | n. | 体面的工资 | a pretty decent wage 相当不错的工资 |
+| value for money | /ˈvæljuː fɔː ˈmʌni/ | phr. | 物有所值 | really good value for your money 钱花得很值 |
+
+---
+
+## 双语对照
+
+**Julia:** Hey Todd, just talking about your website. Do you do everything on that site, all the recordings, the editing, everything?
+**朱莉娅：** 嘿，托德，说到你的网站。那个网站上的所有事都是你做的吗？所有录音、编辑，所有的一切？
+
+**Todd:** I used to. Yeah, I think up till the first, for the first six years I did everything. I did, I would record the audio that's step one. And then I would edit the audio and then I would transcribe it and then after I would transcribe it, I would write the quiz and then I would find photos for the audio and then I would make the multimedia which was usually Flash, then I would organise it and upload it on to a web server. So, yeah, I used to do everything.
+**托德：** 以前是。是的，我想最初，头六年我什么都自己做。我确实是这样的：第一步，录音频；然后编辑音频；然后把它转成文字；转完文字后，我写测验题；然后给音频找配图；然后制作多媒体，通常是 Flash；接着整理好，上传到网络服务器。所以，是的，以前我什么都做。
+
+**Julia:** Ah, you're multi-skilled.
+**朱莉娅：** 啊，你真是个多面手。
+
+**Todd:** Yeah, well I learned from it. I learned how to do a little of everything so it was good. But now I actually outsource a lot.
+**托德：** 是啊，不过我从中学会了。我学会了每样都做一点，所以挺好的。但现在我其实把很多工作都外包了。
+
+**Julia:** What does that mean? You have other people do those parts for you?
+**朱莉娅：** 那是什么意思？你让别人替你做那些部分？
+
+**Todd:** Yeah. Like usually I have now around six to seven people around the world that help me out. So I just find people, like digital assistants online, and they specialize in one thing and then I hire them through different agencies and then they do the work for me. So it's great.
+**托德：** 对。现在通常有六七个人在世界各地帮我。我就是在网上找人，比如数字助理，他们各专一项，然后我通过不同的中介机构雇佣他们，他们就替我做这些工作。所以挺棒的。
+
+**Julia:** And how do you choose who you are going to use for those tasks?
+**朱莉娅：** 那你怎么选择把那些任务交给谁？
+
+**Todd:** Well usually what you do is you post a job on a site, you place a bid or you just post a job and then different contractors post a bid and you can look at their experience and then if you find somebody that's say an audio editor or a transcriptionist or a photo editor then you hire them and you could either pay them one set fee for like one job or you can pay them by the hour and I usually pay people by the hour. So like right now I have a transcriptionist who works from Spain, she's a retired secretary and she does all the transcriptions for me now so there's fewer mistakes. There's a student in America who's Chinese who finds my images and she crops them now. It's like a part time job. There's a guy in India who edits a lot of my audio now so he's a professional sound engineer.
+**托德：** 通常的做法是，你在一个网站上发布工作，你出价，或者你只是发布工作，然后不同的承包商来出价，你可以看他们的经验。如果你找到一个比如说音频编辑、转录员或图片编辑的人，就雇佣他们。你可以按单件工作付一笔固定费用，也可以按小时付费，我通常按小时付。比如现在我有一个转录员在西班牙工作，她是位退休秘书，现在所有转录工作都由她做，所以错误更少了。还有一个在美国的中国学生帮我找图片，现在还负责裁剪，算是个兼职。印度有个人现在帮我编辑很多音频，他是专业的音响工程师。
+
+**Julia:** Wow.
+**朱莉娅：** 哇。
+
+**Todd:** Yeah, and I send him the audio and he does that.
+**托德：** 是啊，我把音频发给他，他来做。
+
+**Julia:** So these people are all working like freelancers in their specific field?
+**朱莉娅：** 所以这些人都是作为自由职业者在各自的领域工作？
+
+**Todd:** Yeah, usually what they do is they are professional and maybe they moonlight at night, they do a little extra work or in some cases they just have a part time job and they want to make a little extra money working online or it's their career actually and they work for many people so they'll cobble together many contracts with different people. Like for example the transcriptionist, I know that she does transcription work for five or six contractors or companies so she's always busy. And actually everybody who works for me has contracted work with other people, so yeah, so it's great.
+**托德：** 对。通常他们是专业人士，也许晚上做兼职，多挣点外快；或者有些情况下他们就是有个兼职工作，想在网上多赚点钱；或者这其实就是他们的职业，他们为很多人工作，于是把和不同人的多份合同拼凑在一起。比如说那个转录员，我知道她为五六家承包商或公司做转录，所以她一直很忙。实际上，所有为我工作的人也都和其他人有合同，所以，是的，这挺好。
+
+**Julia:** And you have direct contact with these people or do you just deal with them via the agencies?
+**朱莉娅：** 你和这些人直接接触，还是通过中介机构跟他们打交道？
+
+**Todd:** You can. Well it's an online agency. I use a company called oDesk and I also use another company called Freelancer and they can contact me through there. They usually don't like you to email directly but usually you have to give them your email and then sometimes they email me and we just, you know, contact back and forth. And it's great, we have, we use DropBox so DropBox is a service where we can all share the same folder so we can just share files online and they do whatever work I need done and that's it.
+**托德：** 都可以。这是家在线中介。我用一家叫 oDesk 的公司，还用另一家叫 Freelancer 的公司，他们可以通过那里联系我。他们通常不喜欢你直接发邮件，但一般你得把邮箱给他们，然后有时他们给我发邮件，我们就这样来回联系。这很好，我们用 Dropbox——Dropbox 是一项服务，我们可以共享同一个文件夹，在线共享文件，他们做完我需要的工作，就这样。
+
+**Julia:** Wow, it sounds great.
+**朱莉娅：** 哇，听起来很棒。
+
+**Todd:** Yeah.
+**托德：** 是啊。
+
+**Julia:** Convenient.
+**朱莉娅：** 很方便。
+
+**Todd:** Yeah, it's great.
+**托德：** 是啊，很棒。
+
+**Julia:** Are you always happy with the quality of the work you get then?
+**朱莉娅：** 那你对得到的工作质量总是满意吗？
+
+**Todd:** Usually most people are really good. I mean sometimes you get contractors that aren't the best but yeah it's good. And you know the thing is it doesn't cost that much money. You know you might have let's say somebody does ten hours of work one week and you know they make ten dollars an hour, I mean in some countries that's a lot of money, that's pretty good money so they get a pretty decent wage and you get really good value for your money and it's a real big help for me. I can do more with the website by outsourcing it.
+**托德：** 通常大多数人都非常好。我是说，有时你会遇到不太行的承包商，但总体来说挺好的。而且你知道，这花不了多少钱。比如说某人一周做十小时工作，每小时挣十美元——我的意思是在某些国家那可是一大笔钱，相当不错了，所以他们拿到相当体面的工资，而你的钱花得非常值。这对我帮助很大，通过外包，我能把网站做得更多更好。

@@ -1,17 +1,75 @@
 # 13 | The Cost of Living
 来源: https://elllo.org/english/1301/T1326-Dan-LivingCosts.htm
 音频: audio/13_S4.mp3
-时长: 248 秒 | 难度: C1 |  IELTS 对应: S4 | 话题: 经济/生活
+时长: 248 秒 | 难度: C1 | IELTS 对应: S4 | 话题: 经济/生活
 
-Todd: So I'm here with Dan, and he lives in Bali, Indonesia. And he’s talking about slow travel, which is the concept of living in a foreign country for a long time to experience the culture and the lifestyle.
-Dan, can you talk a little bit about the cost, like if somebody wants to really do this, how much money do they need for housing, transportation, food, things like that?
-Dan: Well, when I quit my job four years ago, I had a mantra in my head. And I always said, all I need to be happy in life is a thousand bucks and a backpack. And I thought, if I could really simplify my life and take away all the overhead cost of car payment or a mortgage on a house or student load debts, credit cards, things like that, all I would need is a thousand dollars of income a month in order to own my time and to spend my time going to anywhere I wanted.
-I think realistically in places in Southeast Asia, if you want to move around every two or three months or go visit friends at another city, you're going to want at least $1,500 to $2,000 a month. And that’s going to give you, I would say, a quite luxurious lifestyle.
-Obviously, you could come here to Bali and live for $700 a month and you could do the same in Nha Trang like we’re talking earlier, maybe even easier in Vietnam. But the real cost come in is when you want to explore and move around internationally. So if you’re living in Nha Trang and you’d like to visit a friend in Bangkok every three months or something like that, you’re going to want more like 1,500 to 2,000 a month.
-Todd: So could you like break down the cost? So what kind of cost are we talking here? Like how much would you pay for housing? How much would you pay, you know, for food every month? How much would you pay for health insurance? Things like that.
-Dan: Sure, I mean, if we can make like a vast generalization across Southeast Asia in general. I know it’s a huge place but in most places for a furnished apartment, for a solo traveler, you’re going to look at anywhere from $250 to $750 a month. So let’s just ballpark it and say $500. You know, in a place like Manila, you’re going to get a great apartment for $500. In a place like Bangkok, you’re going to get even better apartment for $500. And again, you have to commit to a month at least to get these kinds of rates. But if you’re willing to do that, stay for few months, you’re going to get really good advantage there.
-Let’s take Bangkok as an example. $500, you’re going to have a great apartment. For another $500, you are going to eat like King Midas. And then let’s say your internet is $30 a month and your health insurance in $120 a month. We’re at about $1,200 a month now. And I’d say, on top of that, it's all about the most dangerous habit for your wallet on the planet, and it is travel. So if you decide that you want to go home for Christmas and you want to go home for Thanksgiving as well for Americans, you know, that’s going to kill your piggy bank. But if you don’t travel so much, you could easily stay in a place like Bangkok for $1,000 to $1,500 a month.
-Todd: So, what about like a, you know, going out having beers and thinks like that? Like are there certain habits that you have to kind of curtail or keep down so that you save money?
-Dan: Well, it really depends where you live. So, in the Philippines you could go out and party every night and it won’t make a dent in your wallet. Whereas in places like here in Bali, you had to be really careful because beers can be $7 for one cocktail. So if you go out to the club and you order 4 cocktails, and you meet a cute girl and you buy her 2 cocktails, that could easily turn into a $50 evening, and that’s going to kill your traveler’s budget.
-So generally in Southeast Asia going out for social drinks isn’t a big impact on your wallet because booze here is relatively cheap. But definitely that can have a big impact.
-Todd: Alright, thanks for the advice.
+---
+
+## 生词与词组（含音标）
+
+| 词 / 词组 | 音标 (IPA) | 词性 | 中文释义 | 例句 |
+| --- | --- | --- | --- | --- |
+| slow travel | /sləʊ ˈtrævl/ | n. | 慢旅行 | talking about slow travel 谈论慢旅行 |
+| concept | /ˈkɒnsept/ | n. | 概念 | the concept of living in a foreign country 在外国长期生活的概念 |
+| lifestyle | /ˈlaɪfstaɪl/ | n. | 生活方式 | experience the culture and the lifestyle 体验文化和生活方式 |
+| mantra | /ˈmæntrə/ | n. | 口头禅，箴言 | I had a mantra in my head 我脑海里有个信条 |
+| buck | /bʌk/ | n. | （美口）美元 | a thousand bucks 一千美元 |
+| backpack | /ˈbækpæk/ | n. | 背包 | a thousand bucks and a backpack 一千美元和一个背包 |
+| simplify | /ˈsɪmplɪfaɪ/ | v. | 简化 | simplify my life 简化我的生活 |
+| overhead cost | /ˈəʊvəhed kɒst/ | n. | 日常开销，间接费用 | take away all the overhead cost 去掉所有日常开销 |
+| mortgage | /ˈmɔːɡɪdʒ/ | n. | 房贷，抵押贷款 | a mortgage on a house 房子的房贷 |
+| student loan debt | /ˈstjuːdnt ləʊn det/ | n. | 学生贷款债务 | student loan debts 学生贷款债务 |
+| realistically | /ˌriːəˈlɪstɪkli/ | adv. | 现实地看 | realistically in places in Southeast Asia 现实地看在东南亚 |
+| luxurious | /lʌɡˈʒʊəriəs/ | adj. | 奢华的 | a quite luxurious lifestyle 相当奢华的生活方式 |
+| break down the cost | /breɪk daʊn ði kɒst/ | phr. | 细分成本 | break down the cost 把费用细分一下 |
+| vast generalization | /vɑːst ˌdʒenərəlaɪˈzeɪʃn/ | n. | 大范围的概括 | make a vast generalization 做一个大体的概括 |
+| furnished apartment | /ˈfɜːnɪʃt əˈpɑːtmənt/ | n. | 带家具的公寓 | a furnished apartment 一间带家具的公寓 |
+| solo traveler | /ˈsəʊləʊ ˈtrævələ(r)/ | n. | 独自旅行者 | for a solo traveler 对一个独自旅行者来说 |
+| ballpark | /ˈbɔːlpɑːk/ | v. | 粗略估算 | let's just ballpark it 我们大致估算一下 |
+| commit to | /kəˈmɪt tuː/ | phr. | 承诺，投入 | commit to a month at least 至少住满一个月 |
+| health insurance | /helθ ɪnˈʃʊrəns/ | n. | 健康保险 | your health insurance 你的健康保险 |
+| piggy bank | /ˈpɪɡi bæŋk/ | n. | 储蓄罐 | kill your piggy bank 掏空你的积蓄 |
+| curtail | /kɜːˈteɪl/ | v. | 缩减，限制 | curtail or keep down 缩减或控制 |
+| make a dent in | /meɪk ə dent ɪn/ | phr. | 对……造成明显影响 | won't make a dent in your wallet 不会明显影响你的钱包 |
+| booze | /buːz/ | n. | 酒（口） | booze here is relatively cheap 这里的酒相对便宜 |
+| traveler's budget | /ˈtrævələz ˈbʌdʒɪt/ | n. | 旅行预算 | kill your traveler's budget 毁掉你的旅行预算 |
+
+---
+
+## 双语对照
+
+**Todd:** So I'm here with Dan, and he lives in Bali, Indonesia. And he's talking about slow travel, which is the concept of living in a foreign country for a long time to experience the culture and the lifestyle.
+**托德：** 现在和我一起的是丹，他住在印度尼西亚巴厘岛。我们来聊"慢旅行"，也就是在异国长期居住、体验当地文化和生活方式的概念。
+
+**Todd:** Dan, can you talk a little bit about the cost, like if somebody wants to really do this, how much money do they need for housing, transportation, food, things like that?
+**托德：** 丹，你能谈谈费用吗？比如有人真想这么做，住房、交通、食物这些需要多少钱？
+
+**Dan:** Well, when I quit my job four years ago, I had a mantra in my head. And I always said, all I need to be happy in life is a thousand bucks and a backpack. And I thought, if I could really simplify my life and take away all the overhead cost of car payment or a mortgage on a house or student load debts, credit cards, things like that, all I would need is a thousand dollars of income a month in order to own my time and to spend my time going to anywhere I wanted.
+**丹：** 嗯，四年前我辞职的时候，脑子里有句箴言。我总说，人生要快乐，我只需要一千美元和一个背包。我想，如果我真能简化生活，去掉所有日常开销——车贷、房贷、学生贷款、信用卡之类，那么我每月只需要一千美元的收入，就能掌控自己的时间，想上哪儿就去哪儿。
+
+**Dan:** I think realistically in places in Southeast Asia, if you want to move around every two or three months or go visit friends at another city, you're going to want at least $1,500 to $2,000 a month. And that's going to give you, I would say, a quite luxurious lifestyle.
+**丹：** 我认为现实地看，在东南亚的一些地方，如果你想每两三个月换一个地方，或者去别的城市拜访朋友，每月至少需要 1500 到 2000 美元。我想说，那会让你过上相当奢华的生活。
+
+**Dan:** Obviously, you could come here to Bali and live for $700 a month and you could do the same in Nha Trang like we're talking earlier, maybe even easier in Vietnam. But the real cost come in is when you want to explore and move around internationally. So if you're living in Nha Trang and you'd like to visit a friend in Bangkok every three months or something like that, you're going to want more like 1,500 to 2,000 a month.
+**丹：** 显然，你可以来巴厘岛，每月 700 美元就能生活；就像我们前面说的，在芽庄也能这样，在越南甚至更容易。但真正的开销来自你想去探索、跨国流动的时候。所以如果你住在芽庄，想每三个月去曼谷看朋友之类的，你每月就需要大概 1500 到 2000 美元。
+
+**Todd:** So could you like break down the cost? So what kind of cost are we talking here? Like how much would you pay for housing? How much would you pay, you know, for food every month? How much would you pay for health insurance? Things like that.
+**托德：** 那你能把费用细分一下吗？我们在说哪些开销？比如住房要花多少？每月食物要花多少？健康保险要多少？诸如此类。
+
+**Dan:** Sure, I mean, if we can make like a vast generalization across Southeast Asia in general. I know it's a huge place but in most places for a furnished apartment, for a solo traveler, you're going to look at anywhere from $250 to $750 a month. So let's just ballpark it and say $500. You know, in a place like Manila, you're going to get a great apartment for $500. In a place like Bangkok, you're going to get even better apartment for $500. And again, you have to commit to a month at least to get these kinds of rates. But if you're willing to do that, stay for few months, you're going to get really good advantage there.
+**丹：** 当然。我的意思是，如果我们可以对东南亚整体做个大致的概括。我知道那是个很大的地方，但在大多数地方，一个人住的话，带家具的公寓每月大概在 250 到 750 美元之间。我们就粗略按 500 美元算吧。你知道，在马尼拉这样的地方，500 美元能租到很棒的公寓；在曼谷这样的地方，500 美元能租到更好的公寓。再说一次，你得至少住满一个月才能拿到这种价位。但如果你愿意这么做，住上几个月，就能得到很大的好处。
+
+**Dan:** Let's take Bangkok as an example. $500, you're going to have a great apartment. For another $500, you are going to eat like King Midas. And then let's say your internet is $30 a month and your health insurance in $120 a month. We're at about $1,200 a month now. And I'd say, on top of that, it's all about the most dangerous habit for your wallet on the planet, and it is travel. So if you decide that you want to go home for Christmas and you want to go home for Thanksgiving as well for Americans, you know, that's going to kill your piggy bank. But if you don't travel so much, you could easily stay in a place like Bangkok for $1,000 to $1,500 a month.
+**丹：** 以曼谷为例。500 美元，你能租到很棒的公寓。再花 500 美元，你能吃得像国王一样好。然后假设你的网络每月 30 美元，健康保险每月 120 美元。现在我们每月大概 1200 美元了。而我认为，除此之外，最要命的是地球上对你钱包最危险的习惯——旅行。所以如果你决定圣诞节要回国，美国人还要过感恩节也回国，你知道，那会掏空你的积蓄。但如果你不怎么旅行，在曼谷这样的地方每月 1000 到 1500 美元就能轻松过日子。
+
+**Todd:** So, what about like a, you know, going out having beers and thinks like that? Like are there certain habits that you have to kind of curtail or keep down so that you save money?
+**托德：** 那么，像出门喝啤酒之类呢？有没有某些习惯是你必须缩减或控制才能省钱的？
+
+**Dan:** Well, it really depends where you live. So, in the Philippines you could go out and party every night and it won't make a dent in your wallet. Whereas in places like here in Bali, you had to be really careful because beers can be $7 for one cocktail. So if you go out to the club and you order 4 cocktails, and you meet a cute girl and you buy her 2 cocktails, that could easily turn into a $50 evening, and that's going to kill your traveler's budget.
+**丹：** 嗯，这真的取决于你住在哪里。在菲律宾，你可以每晚出去聚会，对你的钱包也造不成什么影响。而在像巴厘岛这样的地方，你就得特别小心，因为一杯鸡尾酒可能要 7 美元。所以如果你去夜店，点了 4 杯鸡尾酒，遇到一个可爱的女孩，又给她买了 2 杯，一个晚上很容易就花掉 50 美元，那会毁掉你的旅行预算。
+
+**Dan:** So generally in Southeast Asia going out for social drinks isn't a big impact on your wallet because booze here is relatively cheap. But definitely that can have a big impact.
+**丹：** 所以总体来说，在东南亚出去喝社交酒不会对钱包造成很大影响，因为这里的酒相对便宜。但那肯定也可能造成很大影响。
+
+**Todd:** Alright, thanks for the advice.
+**托德：** 好的，谢谢你的建议。

@@ -1,55 +1,187 @@
 # 07 | Students by Age
 来源: https://elllo.org/english/1401/1443-Katie-AgeStudents.htm
 音频: audio/07_S3.mp3
-时长: 246 秒 | 难度: B2 |  IELTS 对应: S3 | 话题: 教育/学习
+时长: 246 秒 | 难度: B2 | IELTS 对应: S3 | 话题: 教育/学习
 
-Aimee: So Katie, you're a teacher.
-Katie: Yes.
-Aimee: What is your favorite age group of students?
-Katie: Probably my favorite age group is around the junior high school age. So from about 11 to 15.
-Aimee: Okay.
-Katie: I think they're the most interesting to teach.
-Aimee: What makes them so interesting?
-Katie: Well, they already have personalities. And they're like almost adults but not quite adults. So it's interesting to see like – I think that it's just really interesting to teach them and see how they respond to stuff. It's very different from adults and it's very different from children but it's kind of almost there but not quite.
-Aimee: Yeah. That sort of bridging, bridging age group, I guess.
-Katie: Yeah. So they're still like, they're still young kids. I can still teach them stuff but they're old enough to also do stuff by themselves.
-Aimee: Yes.
-Katie: So it's like the perfect age group to teach, I think.
-Aimee: Yeah. Independence.
-Katie: Yeah.
-Aimee: That's right. What about things like behavior and attitude? I just imagine that age group to be quite challenging. I mean, there's a lot of hormones going on and, you know, personalities are forming, so.
-Katie: Usually when in their first year of junior high school, they're fine because they're all still like, they're still babies. They've gone from being the oldest kids in elementary school to like the babies at junior high school.
-But when they get to second year, that's when they start getting like a bit moody, a bit hormonal, a bit grumpy in class. But then when they go to third grade, that's when they start becoming normal people again, I think.
-Aimee: So the second year is the challenging year.
-Katie: Yeah. Yeah. The terrible twos.
-Aimee: Yeah.
-Katie: Yeah.
-Aimee: Well that works in both ways, huh?
-Katie: Yeah, it does.
-Aimee: So do you have any particular strategies or tips for dealing with that difficult age?
-Katie: I think why they're so moody is because they're – again, they're almost adults. They're becoming adults. So if you stop treating them like kids and start treating them like adults, talking to them like adults, treating them like you treat an adult, then they respond better to that than if you like to shout at them like you would a kid or if you discipline them like you would a kid.
-Aimee: Yeah.
-Katie: Yeah. Just treat them more like adults and they respond to it really well, I think.
-Aimee: So you find they step up to the – they meet the expectations.
-Katie: Most of the time. Most of the time.
-Aimee: Have you ever had any particularly challenging moments in the classroom?
-Katie: Yeah. Yeah.
-Aimee: Silly question really, isn't it?
-Katie: Of course. Yeah. I mean, I've had kids like throw textbooks out the window.
-Aimee: Oh really?
-Katie: I've had kids like punch their fists through walls like just – yeah, I've had lots of angry kids. But they're very rare.
-Aimee: Wow.
-Katie: I've had lots of them but they're rare.
-Aimee: Yeah, that's an interesting…
-Katie: Interesting, yeah.
-Aimee: Yeah.
-Katie: In terms of like overall in a class, there's usually only one in each class that's a troubled student. But I mean, that's anywhere. That happens anywhere.
-Aimee: That's true. So how do you deal with troubled students?
-Katie: I think that's a very difficult question. There's no like textbook way of dealing with troubled students in general because every kid is different. Every kid has a different problem. Every kid is acting out for different reasons. So you have to find out why they're troubled, why they're acting out and try and deal with it in the best way you can.
-Aimee: Uh-hmm.
-Katie: Yeah. Don't get angry. It was probably my best advice even though you feel like strangling them sometimes. But just try and be patient, try and figure out why they're acting out and just deal with it from there.
-Aimee: Yeah. Nine times out of ten, staying calm is probably the best option, isn't it?
-Katie: Hmm. And the one time out of ten, is when you really need to get really angry. That's the scary time.
-Aimee: Yeah. Sometimes, they just need to know because there may be children with, you know, just personalities, strong personalities and they just are maybe showing off to the class, being a clown. And they just need that one moment where you show them, "You have to listen to me. I am the boss" kind of thing.
-Katie: Yeah.
-Aimee: Just get your power back perhaps?
+---
+
+## 生词与词组（含音标）
+
+| 词 / 词组 | 音标 (IPA) | 词性 | 中文释义 | 例句 |
+| --- | --- | --- | --- | --- |
+| age group | /eɪdʒ ɡruːp/ | n. | 年龄段 | favorite age group of students 最喜欢教的年龄段 |
+| junior high school | /ˈdʒuːniə haɪ skuːl/ | n. | 初中 | around the junior high school age 初中年龄段 |
+| personality | /ˌpɜːsəˈnæləti/ | n. | 个性，性格 | they already have personalities 他们已经有个性了 |
+| respond to | /rɪˈspɒnd tuː/ | phr. | 对……作出反应 | see how they respond to stuff 看他们如何回应 |
+| bridge | /brɪdʒ/ | v. | 架桥，弥合 | that bridging age group 那个过渡年龄段 |
+| independence | /ˌɪndɪˈpendəns/ | n. | 独立 | yeah, independence 是啊，独立 |
+| behavior | /bɪˈheɪvjə(r)/ | n. | 行为，举止 | things like behavior and attitude 行为和态度方面 |
+| hormone | /ˈhɔːməʊn/ | n. | 荷尔蒙，激素 | a lot of hormones going on 荷尔蒙大量变化 |
+| moody | /ˈmuːdi/ | adj. | 情绪化的，闷闷不乐的 | getting a bit moody 变得有点情绪化 |
+| hormonal | /hɔːˈməʊnl/ | adj. | 荷尔蒙的 | a bit hormonal 有点受荷尔蒙影响 |
+| grumpy | /ˈɡrʌmpi/ | adj. | 脾气坏的 | a bit grumpy in class 课上有点暴躁 |
+| the terrible twos | /ðə ˈterəbl tuːz/ | phr. | 可怕的两岁（喻叛逆期） | the terrible twos 说的就是"可怕的两岁" |
+| strategy | /ˈstrætədʒi/ | n. | 策略，方法 | strategies for dealing with that age 应对那个年龄段的方法 |
+| discipline | /ˈdɪsəplɪn/ | v. | 管教，惩罚 | discipline them like a kid 像对孩子那样管教他们 |
+| step up | /step ʌp/ | phr. | 提升，承担责任 | they step up to the expectations 他们达到了期望 |
+| meet the expectations | /miːt ði ˌekspekˈteɪʃnz/ | phr. | 达到期望 | they meet the expectations 他们不负期望 |
+| punch one's fists through | /pʌntʃ wʌnz fɪsts θruː/ | phr. | 用拳头砸穿 | punch their fists through walls 用拳头砸墙 |
+| troubled student | /ˈtrʌbld ˈstjuːdnt/ | n. | 问题学生 | a troubled student 一个问题学生 |
+| act out | /ækt aʊt/ | phr. | （儿童）闹情绪，行为出格 | why they're acting out 他们为什么行为出格 |
+| strangle | /ˈstræŋɡl/ | v. | 掐死，使窒息 | you feel like strangling them 你恨不得掐死他们 |
+| nine times out of ten | /naɪn taɪmz aʊt əv ten/ | phr. | 十有八九 | nine times out of ten 十有八九 |
+| show off | /ʃəʊ ɒf/ | phr. | 炫耀，出风头 | showing off to the class 在班上出风头 |
+
+---
+
+## 双语对照
+
+**Aimee:** So Katie, you're a teacher.
+**艾米：** 那么凯蒂，你是一名老师。
+
+**Katie:** Yes.
+**凯蒂：** 是的。
+
+**Aimee:** What is your favorite age group of students?
+**艾米：** 你最喜欢教哪个年龄段的学生？
+
+**Katie:** Probably my favorite age group is around the junior high school age. So from about 11 to 15.
+**凯蒂：** 大概是最喜欢初中这个年龄段吧，也就是 11 岁到 15 岁左右。
+
+**Aimee:** Okay.
+**艾米：** 好的。
+
+**Katie:** I think they're the most interesting to teach.
+**凯蒂：** 我觉得教他们最有意思。
+
+**Aimee:** What makes them so interesting?
+**艾米：** 他们什么地方这么有意思？
+
+**Katie:** Well, they already have personalities. And they're like almost adults but not quite adults. So it's interesting to see like – I think that it's just really interesting to teach them and see how they respond to stuff. It's very different from adults and it's very different from children but it's kind of almost there but not quite.
+**凯蒂：** 嗯，他们已经有自己的个性了。他们差不多算成年人，但又不完全是成年人。所以观察他们挺有意思——我觉得教他们、看他们如何回应各种事情真的很有趣。这跟教成人很不一样，跟教小孩也很不一样，他们有点接近成人，但还差那么一点。
+
+**Aimee:** Yeah. That sort of bridging, bridging age group, I guess.
+**艾米：** 是啊。我想那是个承上启下、过渡性的年龄段。
+
+**Katie:** Yeah. So they're still like, they're still young kids. I can still teach them stuff but they're old enough to also do stuff by themselves.
+**凯蒂：** 对。所以他们一方面还是小孩子，我还能教他们东西；但另一方面他们已经够大了，也能自己做一些事。
+
+**Aimee:** Yes.
+**艾米：** 是的。
+
+**Katie:** So it's like the perfect age group to teach, I think.
+**凯蒂：** 所以我觉得这是最适合教的年龄段。
+
+**Aimee:** Yeah. Independence.
+**艾米：** 是啊，独立性。
+
+**Katie:** Yeah.
+**凯蒂：** 对。
+
+**Aimee:** That's right. What about things like behavior and attitude? I just imagine that age group to be quite challenging. I mean, there's a lot of hormones going on and, you know, personalities are forming, so.
+**艾米：** 没错。那行为和态度方面呢？我总觉得那个年龄段挺有挑战性。我是说，他们体内荷尔蒙变化很大，而且性格也在形成，所以……
+
+**Katie:** Usually when in their first year of junior high school, they're fine because they're all still like, they're still babies. They've gone from being the oldest kids in elementary school to like the babies at junior high school.
+**凯蒂：** 通常他们初一的时候还好，因为大家还是像小孩子。他们从小学里最大的孩子，一下子变成了初中里最小的孩子。
+
+**Katie:** But when they get to second year, that's when they start getting like a bit moody, a bit hormonal, a bit grumpy in class. But then when they go to third grade, that's when they start becoming normal people again, I think.
+**凯蒂：** 但到了初二，他们就开始有点情绪化、有点受荷尔蒙影响、上课有点暴躁。不过到了初三，我想他们又开始变回正常人了。
+
+**Aimee:** So the second year is the challenging year.
+**艾米：** 所以初二是最难搞的一年。
+
+**Katie:** Yeah. Yeah. The terrible twos.
+**凯蒂：** 是啊，是啊。"可怕的两岁"。
+
+**Aimee:** Yeah.
+**艾米：** 嗯。
+
+**Katie:** Yeah.
+**凯蒂：** 对。
+
+**Aimee:** Well that works in both ways, huh?
+**艾米：** 嗯，这个词两边都说得通，是吧？
+
+**Katie:** Yeah, it does.
+**凯蒂：** 是啊，确实。
+
+**Aimee:** So do you have any particular strategies or tips for dealing with that difficult age?
+**艾米：** 那你有什么特别的策略或技巧来应对那个难教的年龄段吗？
+
+**Katie:** I think why they're so moody is because they're – again, they're almost adults. They're becoming adults. So if you stop treating them like kids and start treating them like adults, talking to them like adults, treating them like you treat an adult, then they respond better to that than if you like to shout at them like you would a kid or if you discipline them like you would a kid.
+**凯蒂：** 我觉得他们之所以这么情绪化，是因为——再说一次，他们差不多是成年人了，正在变成大人。所以如果你不再把他们当小孩，而是当大人对待，像跟成年人那样跟他们说话，像对待成年人那样对待他们，那么他们的反应会比你对他们大吼大叫、或者像管小孩那样管教他们要好得多。
+
+**Aimee:** Yeah.
+**艾米：** 嗯。
+
+**Katie:** Yeah. Just treat them more like adults and they respond to it really well, I think.
+**凯蒂：** 对。就是把他们更多当大人对待，我觉得他们的回应会非常好。
+
+**Aimee:** So you find they step up to the – they meet the expectations.
+**艾米：** 所以你发现他们会提升自己——能达到你的期望。
+
+**Katie:** Most of the time. Most of the time.
+**凯蒂：** 大多数时候，大多数时候是这样。
+
+**Aimee:** Have you ever had any particularly challenging moments in the classroom?
+**艾米：** 你在课堂上遇到过特别棘手的时刻吗？
+
+**Katie:** Yeah. Yeah.
+**凯蒂：** 有，有。
+
+**Aimee:** Silly question really, isn't it?
+**艾米：** 这问题问得有点傻，是吧？
+
+**Katie:** Of course. Yeah. I mean, I've had kids like throw textbooks out the window.
+**凯蒂：** 当然啦。我是说，我有学生把课本扔出窗外过。
+
+**Aimee:** Oh really?
+**艾米：** 哦，真的吗？
+
+**Katie:** I've had kids like punch their fists through walls like just – yeah, I've had lots of angry kids. But they're very rare.
+**凯蒂：** 我有学生用拳头砸墙，就是那种——是啊，我遇到过很多愤怒的孩子，但都很罕见。
+
+**Aimee:** Wow.
+**艾米：** 哇。
+
+**Katie:** I've had lots of them but they're rare.
+**凯蒂：** 我遇到过不少，但总体来说很少见。
+
+**Aimee:** Yeah, that's an interesting…
+**艾米：** 是啊，这倒挺有意思……
+
+**Katie:** Interesting, yeah.
+**凯蒂：** 有意思，是啊。
+
+**Aimee:** Yeah.
+**艾米：** 嗯。
+
+**Katie:** In terms of like overall in a class, there's usually only one in each class that's a troubled student. But I mean, that's anywhere. That happens anywhere.
+**凯蒂：** 就整个班级而言，通常每个班只有一个问题学生。但我的意思是，哪儿都一样，哪儿都有这种事。
+
+**Aimee:** That's true. So how do you deal with troubled students?
+**艾米：** 说得对。那你怎么应对问题学生？
+
+**Katie:** I think that's a very difficult question. There's no like textbook way of dealing with troubled students in general because every kid is different. Every kid has a different problem. Every kid is acting out for different reasons. So you have to find out why they're troubled, why they're acting out and try and deal with it in the best way you can.
+**凯蒂：** 我觉得这是个很难的问题。总体上没有一个教科书式的标准方法来应对问题学生，因为每个孩子都不一样，每个孩子的问题都不同，每个孩子行为出格的原因也不同。所以你得弄清楚他们为什么出问题、为什么闹，然后尽你所能用最好的方式去处理。
+
+**Aimee:** Uh-hmm.
+**艾米：** 嗯嗯。
+
+**Katie:** Yeah. Don't get angry. It was probably my best advice even though you feel like strangling them sometimes. But just try and be patient, try and figure out why they're acting out and just deal with it from there.
+**凯蒂：** 对，别生气。这大概是我最好的建议了，尽管有时候你恨不得掐死他们。但要尽量有耐心，试着弄明白他们为什么闹，然后从那里入手解决。
+
+**Aimee:** Yeah. Nine times out of ten, staying calm is probably the best option, isn't it?
+**艾米：** 是啊。十有八九，保持冷静可能是最好的选择，对吧？
+
+**Katie:** Hmm. And the one time out of ten, is when you really need to get really angry. That's the scary time.
+**凯蒂：** 嗯。而剩下那十分之一，就是你真的需要非常生气的时候。那才是可怕的时刻。
+
+**Aimee:** Yeah. Sometimes, they just need to know because there may be children with, you know, just personalities, strong personalities and they just are maybe showing off to the class, being a clown. And they just need that one moment where you show them, "You have to listen to me. I am the boss" kind of thing.
+**艾米：** 是啊。有时候他们就是得明白这一点，因为有些孩子性格很强，可能就是在班上出风头、当小丑。他们就需要那么一个时刻，你让他们知道："你必须听我的，我说了算。"
+
+**Katie:** Yeah.
+**凯蒂：** 对。
+
+**Aimee:** Just get your power back perhaps?
+**艾米：** 也许只是把你的威信拿回来？

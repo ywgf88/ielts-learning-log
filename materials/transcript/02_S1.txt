@@ -1,33 +1,117 @@
 # 02 | Wedding Review
 来源: https://elllo.org/english/1201/1214-Nathan-Wedding.htm
 音频: audio/02_S1.mp3
-时长: 215 秒 | 难度: B2 |  IELTS 对应: S1 | 话题: 活动筹备
+时长: 215 秒 | 难度: B2 | IELTS 对应: S1 | 话题: 活动筹备
 
-Julia: So we're talking about your wedding, Nathan. Was it a stressful experience for you?
-Nathan: Yes, I think you could say that it was pretty stressful in several ways. The first one was a kind of stupid thing was that a long time ago I'd broken a tooth and a couple of days before I got married, the tooth got stuck in a chocolate bar and broke again. So I'd been to an emergency...
-Julia: You looked pretty then?
-Nathan: Yeah, I'd been to an emergency dentist session to have a new cap stuck on but I was really worried that (a) I couldn't speak properly because my mouth was still a bit getting used to the shape of the tooth and I was worried that the tooth was going to fall off but also I'm not very good in front of large groups of people and I had to, I had to do some speeches and I hadn't really...
-Julia: You made a speech?
-Nathan: Yeah, I didn't really memorize the speeches properly and so I really struggled with the speeches but I think the other thing was that I couldn't relax because everybody was taking photos and every time I wanted to have a drink of beer or have a mouthful of food, someone was like just one more photo, just one more photo and so I kept on saying to people like I'm really tired, you know, I'd really like to eat my food and everybody kept on coming up and taking photos and I actually got a bit frustrated and a bit...
-Julia: You were grumpy on your wedding day?
-Nathan: Well, I get grumpy everywhere. We had three parties so the first party was...
-Julia: Three parties?
-Nathan: Yeah, we had the wedding ceremony and then we had the meal and then we had like a second party where we did some games and then we had a third party at a karaoke booth which was fantastic.
-Julia: Right and were you still in your wedding gear for all those parties?
-Nathan: Yeah. Actually I said to you some time before that my wife had two wedding dresses but by the time we went to karaoke she was on her third wedding dress.
-Julia: Oh, wow.
-Nathan: So she had a pretty good time getting changed.
-Julia: It was a huge event then?
-Nathan: It was.
-Julia: How long did it take to plan this wedding?
-Nathan: I think it took only two months. My wife's pretty organized so she's like this is going to happen, this is going to happen, boom, boom, boom.
-Julia: So she made most of the important stressful decisions?
-Nathan: Oh yeah. The planning was easy for me. I just said yes to everything.
-Julia: And did you go on a honeymoon?
-Nathan: That's a major bone of contention. That's, I've never been forgiven for this because we, I guess we really didn't have a huge amount of money and afterwards my wife wanted to take...
-Julia: You spent a lot on the wedding.
-Nathan: Yeah, she wanted to have a really romantic honeymoon in the Maldives and I'd actually put the idea of the Maldives into her head when I was drinking one time and afterwards, we didn't do anything after the wedding because we'd been really busy during the wedding getting friends and family to fly in.
-Julia: You needed a break?
-Nathan: Yeah, but then about a month later we went to Thailand and then we went to Singapore and we did lots of small trips in Malaysia and different things but they weren't really romantic and so my wife is still waiting for her romantic honeymoon.
-Julia: You went travelling, well that's nice.
-Nathan: Yeah, well.
+---
+
+## 生词与词组（含音标）
+
+| 词 / 词组 | 音标 (IPA) | 词性 | 中文释义 | 例句 |
+| --- | --- | --- | --- | --- |
+| stressful | /ˈstresfl/ | adj. | 充满压力的，紧张的 | a stressful experience 一段紧张的经历 |
+| get stuck | /ɡet stʌk/ | phr. | 卡住，被卡 | the tooth got stuck 牙齿被卡住了 |
+| emergency dentist | /iˈmɜːdʒənsi ˈdentɪst/ | n. | 急诊牙医 | an emergency dentist session 一次急诊牙医处理 |
+| cap | /kæp/ | n. | 牙冠 | a new cap stuck on 装上一个新牙冠 |
+| get used to | /ɡet juːst tuː/ | phr. | 习惯于 | getting used to the shape 适应那个形状 |
+| fall off | /fɔːl ɒf/ | phr. | 脱落 | the tooth was going to fall off 牙齿快要掉了 |
+| memorize | /ˈmeməraɪz/ | v. | 记住，背熟 | memorize the speeches 背熟致辞 |
+| struggle with | /ˈstrʌɡl wɪð/ | phr. | 费力应对，苦于 | struggled with the speeches 致辞讲得很吃力 |
+| mouthful | /ˈmaʊθfʊl/ | n. | 一口（食物） | have a mouthful of food 吃一口东西 |
+| frustrated | /frʌˈstreɪtɪd/ | adj. | 沮丧的，恼火的 | got a bit frustrated 变得有点烦躁 |
+| grumpy | /ˈɡrʌmpi/ | adj. | 脾气坏的，爱发牢骚的 | grumpy on your wedding day 婚礼那天板着脸 |
+| ceremony | /ˈserəməni/ | n. | 典礼，仪式 | the wedding ceremony 婚礼仪式 |
+| karaoke booth | /ˌkæriˈəʊki buːθ/ | n. | 卡拉OK包房 | a third party at a karaoke booth 在KTV办的第三场派对 |
+| wedding gear | /ˈwedɪŋ ɡɪə(r)/ | n. | 婚礼行头 | still in your wedding gear 还穿着婚礼服 |
+| organized | /ˈɔːɡənaɪzd/ | adj. | 有条理的，组织能力强的 | my wife's pretty organized 我妻子很有条理 |
+| bone of contention | /bəʊn əv kənˈtenʃn/ | phr. | 争执的焦点 | a major bone of contention 一个主要争议点 |
+| forgive | /fəˈɡɪv/ | v. | 原谅 | never been forgiven for this 这事一直没被原谅 |
+| romantic honeymoon | /rəʊˈmæntɪk ˈhʌnimuːn/ | n. | 浪漫的蜜月 | a really romantic honeymoon 一场真正浪漫的蜜月 |
+
+---
+
+## 双语对照
+
+**Julia:** So we're talking about your wedding, Nathan. Was it a stressful experience for you?
+**朱莉娅：** 我们来聊聊你的婚礼，内森。对你来说那是一段压力很大的经历吗？
+
+**Nathan:** Yes, I think you could say that it was pretty stressful in several ways. The first one was a kind of stupid thing was that a long time ago I'd broken a tooth and a couple of days before I got married, the tooth got stuck in a chocolate bar and broke again. So I'd been to an emergency...
+**内森：** 是的，可以说在几个方面都挺有压力。第一件事有点蠢：很久以前我弄坏过一颗牙，结婚前几天，那颗牙卡在巧克力棒里，又断了。所以我去了急诊……
+
+**Julia:** You looked pretty then?
+**朱莉娅：** 那你当时看着还挺帅？
+
+**Nathan:** Yeah, I'd been to an emergency dentist session to have a new cap stuck on but I was really worried that (a) I couldn't speak properly because my mouth was still a bit getting used to the shape of the tooth and I was worried that the tooth was going to fall off but also I'm not very good in front of large groups of people and I had to, I had to do some speeches and I hadn't really...
+**内森：** 是啊，我去了急诊牙医那儿装了个新牙冠。但我特别担心：一是我说不清楚话，因为嘴里还在适应那颗牙的形状；二是担心牙会掉。另外，我不太擅长在大群人面前讲话，可我还得致辞，而我其实并没有真的……
+
+**Julia:** You made a speech?
+**朱莉娅：** 你致辞了？
+
+**Nathan:** Yeah, I didn't really memorize the speeches properly and so I really struggled with the speeches but I think the other thing was that I couldn't relax because everybody was taking photos and every time I wanted to have a drink of beer or have a mouthful of food, someone was like just one more photo, just one more photo and so I kept on saying to people like I'm really tired, you know, I'd really like to eat my food and everybody kept on coming up and taking photos and I actually got a bit frustrated and a bit...
+**内森：** 是的，我没真正把致辞背熟，所以讲得很吃力。不过我觉得另一件事是我没法放松，因为大家都在拍照。每次我想喝口啤酒或者吃一口东西，就有人说"再拍一张，再拍一张"。我就不停跟人说，我真的很累了，我想吃东西，可大家还是不断过来拍照。我其实变得有点烦躁，有点……
+
+**Julia:** You were grumpy on your wedding day?
+**朱莉娅：** 你婚礼那天板着脸了？
+
+**Nathan:** Well, I get grumpy everywhere. We had three parties so the first party was...
+**内森：** 嗯，我在哪儿都爱板着脸。我们办了三场派对，第一场是……
+
+**Julia:** Three parties?
+**朱莉娅：** 三场派对？
+
+**Nathan:** Yeah, we had the wedding ceremony and then we had the meal and then we had like a second party where we did some games and then we had a third party at a karaoke booth which was fantastic.
+**内森：** 对，我们先办了婚礼仪式，然后是晚宴，接着又办了第二场派对，做了些游戏，最后在卡拉OK包房办了第三场，那场特别棒。
+
+**Julia:** Right and were you still in your wedding gear for all those parties?
+**朱莉娅：** 好的。那这几场派对你都还穿着婚礼服吗？
+
+**Nathan:** Yeah. Actually I said to you some time before that my wife had two wedding dresses but by the time we went to karaoke she was on her third wedding dress.
+**内森：** 是啊。其实我之前跟你说过，我妻子准备了两条婚纱，但等我们去唱卡拉OK时，她已经换到第三条了。
+
+**Julia:** Oh, wow.
+**朱莉娅：** 哇哦。
+
+**Nathan:** So she had a pretty good time getting changed.
+**内森：** 所以她换装换得挺开心的。
+
+**Julia:** It was a huge event then?
+**朱莉娅：** 那场面一定很大吧？
+
+**Nathan:** It was.
+**内森：** 确实很大。
+
+**Julia:** How long did it take to plan this wedding?
+**朱莉娅：** 筹备这场婚礼花了多长时间？
+
+**Nathan:** I think it took only two months. My wife's pretty organized so she's like this is going to happen, this is going to happen, boom, boom, boom.
+**内森：** 我觉得只花了两个月。我妻子很有条理，她就是那种"这个要做、那个要做，唰、唰、唰"就办好了的人。
+
+**Julia:** So she made most of the important stressful decisions?
+**朱莉娅：** 所以那些重要又让人头疼的决定大多是她做的？
+
+**Nathan:** Oh yeah. The planning was easy for me. I just said yes to everything.
+**内森：** 是啊。筹备对我来说很容易，我什么都答"好"就行。
+
+**Julia:** And did you go on a honeymoon?
+**朱莉娅：** 那你们去度蜜月了吗？
+
+**Nathan:** That's a major bone of contention. That's, I've never been forgiven for this because we, I guess we really didn't have a huge amount of money and afterwards my wife wanted to take...
+**内森：** 那可是个大争议点。就为这事我一直没被原谅。我想我们当时确实没什么钱，婚礼之后我妻子想去……
+
+**Julia:** You spent a lot on the wedding.
+**朱莉娅：** 你们在婚礼上花了很多钱。
+
+**Nathan:** Yeah, she wanted to have a really romantic honeymoon in the Maldives and I'd actually put the idea of the Maldives into her head when I was drinking one time and afterwards, we didn't do anything after the wedding because we'd been really busy during the wedding getting friends and family to fly in.
+**内森：** 是啊，她想去马尔代夫度一个真正浪漫的蜜月。其实是我有次喝酒时把马尔代夫这个念头灌进她脑子里的。结果婚礼之后我们什么也没做，因为婚礼期间一直忙着安排亲友飞来。
+
+**Julia:** You needed a break?
+**朱莉娅：** 你们需要休息一下？
+
+**Nathan:** Yeah, but then about a month later we went to Thailand and then we went to Singapore and we did lots of small trips in Malaysia and different things but they weren't really romantic and so my wife is still waiting for her romantic honeymoon.
+**内森：** 是的。不过大概一个月后我们去了泰国，又去了新加坡，还在马来西亚到处小旅行，但那些都不算浪漫。所以我妻子到现在还在等她的浪漫蜜月。
+
+**Julia:** You went travelling, well that's nice.
+**朱莉娅：** 你们去旅行了，那也不错啊。
+
+**Nathan:** Yeah, well.
+**内森：** 嗯，算是吧。

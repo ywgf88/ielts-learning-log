@@ -1,24 +1,88 @@
 # 03 | Mega Cities
 来源: https://elllo.org/english/1351/T1361-MW-MegaCityPeople.htm
 音频: audio/03_S2.mp3
-时长: 243 秒 | 难度: B1 |  IELTS 对应: S2 | 话题: 城市/社会
+时长: 243 秒 | 难度: B1 | IELTS 对应: S2 | 话题: 城市/社会
 
-Paul: Goron: Hello, my name is Goron. I’m from Italy.
-Win: My name is Win. I’m from Vietnam.
-Michael: My name is Michael. I’m from Norway.
-Goron: So today, we’re going to discuss about mega cities. So do you have mega cities in your countries?
-Win: Well, Vietnam is still a developing country, but we have several big city. The city I’m from, Ho Chi Minh City is – I think it’s the biggest city in Vietnam. And we have people flocking from the countryside to the city every year. And the population keeps growing but infrastructure is not capable of keeping up with the population, so we kind of have some problem right there.
-Michael: No. Norway does not have any mega city. But even so, we have problems with infrastructure. We have a huge car queues but they’re actually right now, they are doing everything they can to develop that infrastructure. And most of our capital, Oslo, is actually planned – well, it plans for the roads to all be sub-terrestrial.
-Goron: Okay. In Italy, the biggest city is Rome. It’s a really ancient city, as you know. And so for this reason, it was built for horses, for a really small amount of people, not five million as, I think, we have today.
-So the biggest problem in Rome is the traffic jam. Sometimes, it could be terrible, terrible. You can be stuck in the traffic for hours. And you just start to think, “Oh well, I want to get out of here.”
-Michael: Have you – do you have any kinds of rules or like there’s days, specific days where you cannot drive if your sign has this specific number or something like that?
-Goron: They tried to do that, but the drivers in Rome are really famous. They didn’t follow the rules. It’s really hard to have a car incident there. They’re driving like crazy. They are really stressed out about traffic jam and so they’re screaming. They’re horning? So it could be stressful.
-Win: Does the government try to renovate infrastructure of the city?
-Goron: The problem is like it’s really interesting because when they’re trying to dig into Rome, they find something, some monuments or something that’s from the Roman Empire. And they have to stop everything. So they cannot just destroy, you know, the columns or that they maybe, they find some new houses under the ground, then the…
-Michael: Or catacombs.
-Goron: Catacombs, yeah. So really, it’s – and so this one, it’s really difficult to dig into Rome and build new metros for example.
-Michael: So maybe for Italy, it would be better to create like a new capital, like political capital like in Brazil where they have Brasilia which was specifically built only for the politicians.
-Goron: It will be much better to move the capital of Milan actually. I think that, but it’s too much history in Rome to just say, “Oh well, let’s move it out somewhere else.”
-Win: I mean, I think…
-Michael: Would you say that urbanization is a problem in Rome that more and more people are coming to Rome from other places? And what would you think is the reason for that?
-Goron: Not really. It was a problem some decades ago, but not now. Not really. If you can avoid the big city, you do. But as we know, the biggest opportunities that you have for work, for everything are in the big cities. So this is the main reason.
+---
+
+## 生词与词组（含音标）
+
+| 词 / 词组 | 音标 (IPA) | 词性 | 中文释义 | 例句 |
+| --- | --- | --- | --- | --- |
+| mega city | /ˈmeɡə sɪti/ | n. | 特大城市，超级都市 | do you have mega cities 你们有特大城市吗 |
+| developing country | /dɪˈveləpɪŋ ˈkʌntri/ | n. | 发展中国家 | a developing country 一个发展中国家 |
+| flock | /flɒk/ | v. | 成群涌向，聚集 | people flocking from the countryside 人们从农村涌来 |
+| infrastructure | /ˈɪnfrəstrʌktʃə(r)/ | n. | 基础设施 | problems with infrastructure 基础设施方面的问题 |
+| keep up with | /kiːp ʌp wɪð/ | phr. | 跟上，赶上 | keep up with the population 跟上人口增长 |
+| be capable of | /bi ˈkeɪpəbl əv/ | phr. | 有能力做 | not capable of keeping up 无力跟上 |
+| car queue | /kɑː kjuː/ | n. | 汽车长队 | a huge car queue 长长的车流 |
+| sub-terrestrial | /ˌsʌb təˈrestriəl/ | adj. | 地下的 | roads all be sub-terrestrial 道路全部建在地下 |
+| traffic jam | /ˈtræfɪk dʒæm/ | n. | 交通堵塞 | stuck in the traffic jam 堵在车流里 |
+| be stuck in | /bi stʌk ɪn/ | phr. | 被困在 | stuck in the traffic for hours 堵车堵了几个小时 |
+| stress out | /stres aʊt/ | phr. | （使）紧张，压力大 | stressed out about traffic jam 因堵车而烦躁 |
+| horn | /hɔːn/ | v. | 按喇叭 | they're horning 他们在按喇叭 |
+| renovate | /ˈrenəveɪt/ | v. | 翻修，更新 | renovate infrastructure 翻修基础设施 |
+| monument | /ˈmɒnjumənt/ | n. | 古迹，纪念碑 | find some monuments 发现一些古迹 |
+| catacomb | /ˈkætəkuːm/ | n. | 地下墓穴 | Or catacombs. 或者是地下墓穴。 |
+| urbanization | /ˌɜːbənaɪˈzeɪʃn/ | n. | 城市化 | urbanization is a problem 城市化是个问题 |
+
+---
+
+## 双语对照
+
+**Goron:** Hello, my name is Goron. I'm from Italy.
+**戈伦：** 大家好，我叫戈伦，来自意大利。
+
+**Win:** My name is Win. I'm from Vietnam.
+**温：** 我叫温，来自越南。
+
+**Michael:** My name is Michael. I'm from Norway.
+**迈克尔：** 我叫迈克尔，来自挪威。
+
+**Goron:** So today, we're going to discuss about mega cities. So do you have mega cities in your countries?
+**戈伦：** 今天我们讨论特大城市。你们国家有特大城市吗？
+
+**Win:** Well, Vietnam is still a developing country, but we have several big city. The city I'm from, Ho Chi Minh City is – I think it's the biggest city in Vietnam. And we have people flocking from the countryside to the city every year. And the population keeps growing but infrastructure is not capable of keeping up with the population, so we kind of have some problem right there.
+**温：** 越南还是发展中国家，但我们有几座大城市。我家乡胡志明市——我想它是越南最大的城市。每年都有人从农村涌向城市。人口不断增长，但基础设施跟不上人口，所以我们那边确实有些问题。
+
+**Michael:** No. Norway does not have any mega city. But even so, we have problems with infrastructure. We have a huge car queues but they're actually right now, they are doing everything they can to develop that infrastructure. And most of our capital, Oslo, is actually planned – well, it plans for the roads to all be sub-terrestrial.
+**迈克尔：** 没有。挪威没有特大城市。即便如此，我们也有基础设施问题。车排成长龙，不过现在他们正尽全力改善基础设施。我们的首都奥斯陆大部分——呃，规划上是把道路全部建在地下。
+
+**Goron:** Okay. In Italy, the biggest city is Rome. It's a really ancient city, as you know. And so for this reason, it was built for horses, for a really small amount of people, not five million as, I think, we have today.
+**戈伦：** 好的。意大利最大的城市是罗马。如你所知，那是座非常古老的城市。因此它当初是为马车和很少的人口建造的，而不是像我们今天这样的五百万人。
+
+**Goron:** So the biggest problem in Rome is the traffic jam. Sometimes, it could be terrible, terrible. You can be stuck in the traffic for hours. And you just start to think, "Oh well, I want to get out of here."
+**戈伦：** 所以罗马最大的问题是交通堵塞。有时候堵得特别厉害。你可能堵在路上好几个小时，然后就开始想："哦，我真想离开这儿。"
+
+**Michael:** Have you – do you have any kinds of rules or like there's days, specific days where you cannot drive if your sign has this specific number or something like that?
+**迈克尔：** 你们有没有——有没有某种规定，比如特定日期按车牌尾号限行之类的？
+
+**Goron:** They tried to do that, but the drivers in Rome are really famous. They didn't follow the rules. It's really hard to have a car incident there. They're driving like crazy. They are really stressed out about traffic jam and so they're screaming. They're horning? So it could be stressful.
+**戈伦：** 他们试过，但罗马司机实在"出名"。他们不守规矩。在那儿开车不出事故都难。他们开起车来不要命，堵车堵得心烦气躁，于是又叫又按喇叭，所以挺让人紧张的。
+
+**Win:** Does the government try to renovate infrastructure of the city?
+**温：** 政府有没有尝试翻修城市的基础设施？
+
+**Goron:** The problem is like it's really interesting because when they're trying to dig into Rome, they find something, some monuments or something that's from the Roman Empire. And they have to stop everything. So they cannot just destroy, you know, the columns or that they maybe, they find some new houses under the ground, then the...
+**戈伦：** 问题很有意思：每当他们想在罗马挖开地面时，就会发现一些东西，比如古迹，或者罗马帝国时期的遗物。然后一切都得停下来。他们不能随便破坏，比如那些石柱；或者他们可能在地下发现一些房屋遗迹，然后就……
+
+**Michael:** Or catacombs.
+**迈克尔：** 或者是地下墓穴。
+
+**Goron:** Catacombs, yeah. So really, it's – and so this one, it's really difficult to dig into Rome and build new metros for example.
+**戈伦：** 地下墓穴，对。所以真的——正因为这样，在罗马开挖、比如建新地铁非常困难。
+
+**Michael:** So maybe for Italy, it would be better to create like a new capital, like political capital like in Brazil where they have Brasilia which was specifically built only for the politicians.
+**迈克尔：** 那对意大利来说，也许建个新首都更好，像巴西那样有巴西利亚——专门只为政客建造的城市。
+
+**Goron:** It will be much better to move the capital of Milan actually. I think that, but it's too much history in Rome to just say, "Oh well, let's move it out somewhere else."
+**戈伦：** 其实把首都迁到米兰会好得多。我是这么想的，但罗马的历史太厚重了，不可能说一句"好吧，我们搬走"就搬。
+
+**Win:** I mean, I think...
+**温：** 我是说，我觉得……
+
+**Michael:** Would you say that urbanization is a problem in Rome that more and more people are coming to Rome from other places? And what would you think is the reason for that?
+**迈克尔：** 你会说罗马存在城市化问题吗——越来越多的人从别处涌进罗马？你认为原因是什么？
+
+**Goron:** Not really. It was a problem some decades ago, but not now. Not really. If you can avoid the big city, you do. But as we know, the biggest opportunities that you have for work, for everything are in the big cities. So this is the main reason.
+**戈伦：** 不太算。几十年前是个问题，但现在不是了。如果能避开大城市，人们就会避开。但众所周知，最好的工作机会、各种最好的机会都在大城市，这就是主要原因。

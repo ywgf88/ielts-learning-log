@@ -1,19 +1,74 @@
 # 15 | Meditation
 来源: https://elllo.org/english/1501/1528-mark-meditation.htm
 音频: audio/15_S4.mp3
-时长: 217 秒 | 难度: B2 |  IELTS 对应: S4 | 话题: 心理/健康
+时长: 217 秒 | 难度: B2 | IELTS 对应: S4 | 话题: 心理/健康
 
-Mark: Hey, Haruka. I have a question for you. Do you ever meditate?
-Haruka: Only occasionally. I know it's very good for your mental health, but I forget all the time. Do you?
-Mark: I do, but not in the most traditional or usual way. I don't sit in silence very often. I do that too sometimes, but I'll meditate either by going through a guided meditation, like a voice, someone telling me to relax your shoulders and focus on your breathing, et cetera. Or I meditate at other times like when I'm doing the dishes. I just focus on just the act of the water going over my hands or cleaning the dishes. And that's a form of meditation to me.
-Haruka: Do you feel much better after that?
-Mark: I feel calmer. I certainly feel more relaxed. Yeah. I feel like when I do that, my mind usually is going very fast and it's a good way to slow it down and bring it back to a more tolerable way of thinking.
-Haruka: Is meditation similar to zoning out?
-Mark: I guess, but to me, zoning out is letting your mind wander. Whereas meditation, you're bringing it to a single focal point.
-Haruka: I see. Actually, I remember that I have used this app called Undo. It's a very simple three minutes or whatever minutes you choose. And it start with a bamboo sound. And I like it and I feel, yeah, much calmer after that meditation.
-Mark: Yeah. I have the same app. That is the one time I will do a silent meditation. I'll use that app because, like you said, there's this bamboo sound at the beginning and a gong at the end, but it's just silent in between. Other than meditation, what else do you do when you get stressed out?
-Haruka: Recently, I do try to do deeper breathing, inhale and exhale. And also looking at the window, mountains, skies, feeling the breeze. They are all very calming to me. How about you?
-Mark: If I get stressed out or if I'm unhappy, I try to think about other people. What could I do for someone else to make them happy? How could I surprise someone, something like that.
-Haruka: That's very nice of you.
-Mark: Yeah, I guess. It just, it helps me. Because if I don't do tat, I will probably focus too much on whatever's making me unhappy or stressed out. But if I put my attention on someone else, that makes me happy.
-Haruka: I love that way of thinking. I will try that.
+---
+
+## 生词与词组（含音标）
+
+| 词 / 词组 | 音标 (IPA) | 词性 | 中文释义 | 例句 |
+| --- | --- | --- | --- | --- |
+| meditate | /ˈmedɪteɪt/ | v. | 冥想 | do you ever meditate 你冥想吗 |
+| occasionally | /əˈkeɪʒnəli/ | adv. | 偶尔 | only occasionally 只是偶尔 |
+| mental health | /ˈmentl helθ/ | n. | 心理健康 | good for your mental health 对心理健康有益 |
+| in silence | /ɪn ˈsaɪləns/ | phr. | 安静地，沉默地 | sit in silence 静坐 |
+| guided meditation | /ˈɡaɪdɪd ˌmedɪˈteɪʃn/ | n. | 引导式冥想 | go through a guided meditation 做一次引导式冥想 |
+| focus on | /ˈfəʊkəs ɒn/ | phr. | 专注于 | focus on your breathing 专注于呼吸 |
+| et cetera | /ˌet ˈsetərə/ | phr. | 等等，诸如此类 | relax your shoulders, et cetera 放松肩膀等等 |
+| do the dishes | /duː ði ˈdɪʃɪz/ | phr. | 洗碗 | when I'm doing the dishes 当我洗碗时 |
+| tolerable | /ˈtɒlərəbl/ | adj. | 可以忍受的 | a more tolerable way of thinking 一种更能接受的思维方式 |
+| zone out | /zəʊn aʊt/ | phr. | 走神，发呆 | similar to zoning out 和发呆类似 |
+| let your mind wander | /let jɔː maɪnd ˈwɒndə(r)/ | phr. | 任思绪漫游 | letting your mind wander 任由思绪游走 |
+| focal point | /ˈfəʊkəl pɔɪnt/ | n. | 焦点 | bring it to a single focal point 把注意力带到单一焦点 |
+| inhale | /ɪnˈheɪl/ | v. | 吸气 | deeper breathing, inhale and exhale 深呼吸，吸气和呼气 |
+| exhale | /eksˈheɪl/ | v. | 呼气 | inhale and exhale 吸气和呼气 |
+| breeze | /briːz/ | n. | 微风，清风 | feeling the breeze 感受微风 |
+| calming | /ˈkɑːmɪŋ/ | adj. | 令人平静的 | very calming to me 让我很平静 |
+| gong | /ɡɒŋ/ | n. | 锣，铜锣 | a gong at the end 结尾有一声锣响 |
+
+---
+
+## 双语对照
+
+**Mark:** Hey, Haruka. I have a question for you. Do you ever meditate?
+**马克：** 嘿，遥。我有个问题问你。你会冥想吗？
+
+**Haruka:** Only occasionally. I know it's very good for your mental health, but I forget all the time. Do you?
+**遥：** 只是偶尔。我知道这对心理健康很有好处，但我总是忘了做。你呢？
+
+**Mark:** I do, but not in the most traditional or usual way. I don't sit in silence very often. I do that too sometimes, but I'll meditate either by going through a guided meditation, like a voice, someone telling me to relax your shoulders and focus on your breathing, et cetera. Or I meditate at other times like when I'm doing the dishes. I just focus on just the act of the water going over my hands or cleaning the dishes. And that's a form of meditation to me.
+**马克：** 我会，但不是用最传统或常见的方式。我不常静坐。我有时也那样做，但我要么通过引导式冥想来冥想，比如有个声音、有人告诉我放松肩膀、专注于呼吸等等；要么在其他时候冥想，比如洗碗的时候。我只专注于水流过双手的动作，或者清洗碗碟这件事。对我来说那就是一种冥想。
+
+**Haruka:** Do you feel much better after that?
+**遥：** 做完之后你感觉好很多吗？
+
+**Mark:** I feel calmer. I certainly feel more relaxed. Yeah. I feel like when I do that, my mind usually is going very fast and it's a good way to slow it down and bring it back to a more tolerable way of thinking.
+**马克：** 我感觉更平静。我确实觉得更放松。是的。我觉得当我那样做时，我的大脑通常转得很快，这是个好办法，能让它慢下来，回到一种更能接受的思维状态。
+
+**Haruka:** Is meditation similar to zoning out?
+**遥：** 冥想和发呆类似吗？
+
+**Mark:** I guess, but to me, zoning out is letting your mind wander. Whereas meditation, you're bringing it to a single focal point.
+**马克：** 也许是吧，但对我来说，发呆是任由思绪漫游；而冥想，是把注意力带到单一的焦点上。
+
+**Haruka:** I see. Actually, I remember that I have used this app called Undo. It's a very simple three minutes or whatever minutes you choose. And it start with a bamboo sound. And I like it and I feel, yeah, much calmer after that meditation.
+**遥：** 我明白了。其实我记得我用过一个叫 Undo 的应用。它很简单，三分钟或者你选的任意分钟数。它以一段竹子声开始。我喜欢它，冥想完确实感觉平静很多。
+
+**Mark:** Yeah. I have the same app. That is the one time I will do a silent meditation. I'll use that app because, like you said, there's this bamboo sound at the beginning and a gong at the end, but it's just silent in between. Other than meditation, what else do you do when you get stressed out?
+**马克：** 是的。我也有那个应用。那是我唯一会做静默冥想的时候。我会用那个应用，因为像你说的，开头有竹子声，结尾有一声锣响，但中间是静默的。除了冥想，你压力大时还会做什么？
+
+**Haruka:** Recently, I do try to do deeper breathing, inhale and exhale. And also looking at the window, mountains, skies, feeling the breeze. They are all very calming to me. How about you?
+**遥：** 最近，我确实试着做深呼吸，吸气、呼气。还有看看窗外、山峦、天空，感受微风。这些对我来说都很让人平静。你呢？
+
+**Mark:** If I get stressed out or if I'm unhappy, I try to think about other people. What could I do for someone else to make them happy? How could I surprise someone, something like that.
+**马克：** 如果我压力大或者不开心，我会试着想想别人。我能为别人做点什么让他们开心？我怎么能给某人一个惊喜，诸如此类。
+
+**Haruka:** That's very nice of you.
+**遥：** 你真善良。
+
+**Mark:** Yeah, I guess. It just, it helps me. Because if I don't do that, I will probably focus too much on whatever's making me unhappy or stressed out. But if I put my attention on someone else, that makes me happy.
+**马克：** 嗯，算是吧。它确实对我有帮助。因为如果我不这么做，我可能会过度关注那些让我不开心或有压力的事。但如果我把注意力放在别人身上，我就会开心起来。
+
+**Haruka:** I love that way of thinking. I will try that.
+**遥：** 我很喜欢这种思维方式。我会试试。

@@ -1,44 +1,146 @@
 # 04 | New York Tips
 来源: https://elllo.org/english/1351/T1363-Warren-NewYork.htm
 音频: audio/04_S2.mp3
-时长: 189 秒 | 难度: B2 |  IELTS 对应: S2 | 话题: 城市/旅游
+时长: 189 秒 | 难度: B2 | IELTS 对应: S2 | 话题: 城市/旅游
 
-Warren: Hey, Antoinette, why don’t you tell me about growing up in New York?
-Antoinette: New York. Warren, why do you want to know about that? Well, growing up in New York was lots of fun. I loved growing up in New York. I couldn’t imagine growing up anywhere else.
-Warren: Really?
-Antoinette: Yeah, really. The fun things I did – well, lots of movies to go see but I guess you can see movies anywhere in the US. Anywhere in the world for that matter. I enjoyed being able to go to Lincoln Center for concerts or Carnegie Hall and even play in Carnegie Hall. So I did play in Carnegie Hall.
-Warren: Wow. Well, that’s exciting.
-Antoinette: Have you ever been to New York?
-Warren: I have.
-Antoinette: You have.
-Warren: Yeah. I’ve been there twice.
-Antoinette: Okay. What did you do when you were there?
-Warren: The first time, I was with my mother. I was 12 years old. And we went to Central Park and we saw some museums around Central Park.
-Antoinette: You didn’t go into the museums?
-Warren: Yes, we did go into the museums.
-Antoinette: Oh, okay. Yeah. That’s my park, Central Park. How did you find my park? Did you like my park?
-Warren: It was great. I was surprised how big it was.
-Antoinette: It is a big park. That’s what I like about it. You can get lost in the park and almost forget that you’re in a city.
-Warren: Yeah. That’s what I found really neat about it is sometimes I felt like I was in the countryside. But then I would see large buildings.
-Antoinette: Yes. Yeah, I enjoy that, too. Did you know that you could ride horses in the park?
-Warren: No, I didn’t.
-Antoinette: Did you know about the skating rink in the park?
-Warren: Yes. I’ve seen the skating rink on TV.
-Antoinette: Okay. What time of year did you go? What season was it?
-Warren: I’ve been there in the summer and in fall but not winter.
-Antoinette: It’s beautiful in any season, I think. I love Central Park.
-Warren: Yeah, me too. It was very – it was a memorable experience.
-Antoinette: I’m glad to hear that. What other places did you go to?
-Warren: Well, when I was older, I went with my friend and we went on top of the Empire State Building.
-Antoinette: Okay. I’m not sure if they allow you to go up there now.
-Warren: That was around 2004 that we went.
-Antoinette: Okay. Were you able to look over the edge?
-Warren: I don’t know if I was looking over the edge. I think it’s inside but you’re at the top.
-Antoinette: Okay. So yeah, things have changed a bit since I was a little girl.
-Warren: Did it use to be outside that you could go?
-Antoinette: You could go outside. There were these binoculars or I don’t know what they’re called but you put a little change in and you could see the city.
-Warren: Yeah. They had those as well. We could see Central Park and you could even see the Statue of Liberty from there.
-Antoinette: Oh well, I’ve been there.
-Warren: Yeah. Actually, I never got to go. Both times I went to New York, we wanted to go to the Statue of Liberty but we didn’t have enough time.
-Antoinette: Oh well, you should plan another trip.
-Warren: I’d like to, yeah. Sounds great.
+---
+
+## 生词与词组（含音标）
+
+| 词 / 词组 | 音标 (IPA) | 词性 | 中文释义 | 例句 |
+| --- | --- | --- | --- | --- |
+| grow up | /ɡrəʊ ʌp/ | phr. | 成长，长大 | growing up in New York 在纽约长大 |
+| imagine | /ɪˈmædʒɪn/ | v. | 想象 | couldn't imagine growing up anywhere else 想象不出在别处长大 |
+| for that matter | /fɔː ðæt ˈmætə(r)/ | phr. | 就此而言，在这方面 | anywhere in the world for that matter 就这点而言全世界哪儿都行 |
+| concert | /ˈkɒnsət/ | n. | 音乐会 | go to Lincoln Center for concerts 去林肯中心听音乐会 |
+| Carnegie Hall | /kɑːˈneɪɡi hɔːl/ | n. | 卡内基音乐厅 | play in Carnegie Hall 在卡内基音乐厅演出 |
+| memorable | /ˈmemərəbl/ | adj. | 难忘的 | a memorable experience 一次难忘的经历 |
+| skating rink | /ˈskeɪtɪŋ rɪŋk/ | n. | 溜冰场 | the skating rink in the park 公园里的溜冰场 |
+| neat | /niːt/ | adj. | 很棒的，巧妙的 | really neat about it 它很棒的一点 |
+| countryside | /ˈkʌntrisaɪd/ | n. | 乡村，郊外 | felt like I was in the countryside 感觉像在乡下 |
+| look over the edge | /lʊk ˈəʊvə ði edʒ/ | phr. | 探身往下看 | able to look over the edge 能从边缘往下看 |
+| binoculars | /bɪˈnɒkjələz/ | n. | 双筒望远镜 | these binoculars 那些望远镜 |
+| change | /tʃeɪndʒ/ | n. | 零钱 | put a little change in 投一点零钱 |
+| Statue of Liberty | /ˈstætʃuː əv ˈlɪbəti/ | n. | 自由女神像 | see the Statue of Liberty 看自由女神像 |
+| use to | /juːst tuː/ | phr. | 过去常常 | Did it use to be outside? 以前是在室外吗？ |
+
+---
+
+## 双语对照
+
+**Warren:** Hey, Antoinette, why don't you tell me about growing up in New York?
+**沃伦：** 嘿，安托瓦内特，跟我说说你在纽约长大的经历吧？
+
+**Antoinette:** New York. Warren, why do you want to know about that? Well, growing up in New York was lots of fun. I loved growing up in New York. I couldn't imagine growing up anywhere else.
+**安托瓦内特：** 纽约？沃伦，你干嘛想知道这个？嗯，在纽约长大特别有意思。我很喜欢在纽约长大，想象不出在别的地方长大的样子。
+
+**Warren:** Really?
+**沃伦：** 真的吗？
+
+**Antoinette:** Yeah, really. The fun things I did – well, lots of movies to go see but I guess you can see movies anywhere in the US. Anywhere in the world for that matter. I enjoyed being able to go to Lincoln Center for concerts or Carnegie Hall and even play in Carnegie Hall. So I did play in Carnegie Hall.
+**安托瓦内特：** 真的，真的。我做过的好玩的事——嗯，看了很多电影，不过我想在美国哪儿都能看电影，就这点而言全世界哪儿都一样。我喜欢能去林肯中心听音乐会，或者去卡内基音乐厅，甚至还在卡内基音乐厅演出过。我确实在那儿演奏过。
+
+**Warren:** Wow. Well, that's exciting.
+**沃伦：** 哇，那真让人兴奋。
+
+**Antoinette:** Have you ever been to New York?
+**安托瓦内特：** 你去过纽约吗？
+
+**Warren:** I have.
+**沃伦：** 去过。
+
+**Antoinette:** You have.
+**安托瓦内特：** 你去过啊。
+
+**Warren:** Yeah. I've been there twice.
+**沃伦：** 是的，去过两次。
+
+**Antoinette:** Okay. What did you do when you were there?
+**安托瓦内特：** 好。你在那儿做了什么？
+
+**Warren:** The first time, I was with my mother. I was 12 years old. And we went to Central Park and we saw some museums around Central Park.
+**沃伦：** 第一次是和我妈妈一起去的，那时我 12 岁。我们去了中央公园，还看了中央公园周边的一些博物馆。
+
+**Antoinette:** You didn't go into the museums?
+**安托瓦内特：** 你们没进博物馆里面？
+
+**Warren:** Yes, we did go into the museums.
+**沃伦：** 不，我们确实进去了。
+
+**Antoinette:** Oh, okay. Yeah. That's my park, Central Park. How did you find my park? Did you like my park?
+**安托瓦内特：** 哦，好的。中央公园可是"我的公园"。你觉得我的公园怎么样？喜欢吗？
+
+**Warren:** It was great. I was surprised how big it was.
+**沃伦：** 特别棒。我很惊讶它有那么大。
+
+**Antoinette:** It is a big park. That's what I like about it. You can get lost in the park and almost forget that you're in a city.
+**安托瓦内特：** 它确实很大，这正是我喜欢它的地方。你在公园里会迷路，几乎忘了自己身在一座城市里。
+
+**Warren:** Yeah. That's what I found really neat about it is sometimes I felt like I was in the countryside. But then I would see large buildings.
+**沃伦：** 是啊。我觉得它最妙的地方就在这：有时感觉自己置身于乡间，但一抬头又能看见高楼大厦。
+
+**Antoinette:** Yes. Yeah, I enjoy that, too. Did you know that you could ride horses in the park?
+**安托瓦内特：** 对，我也喜欢这一点。你知道公园里可以骑马吗？
+
+**Warren:** No, I didn't.
+**沃伦：** 不知道。
+
+**Antoinette:** Did you know about the skating rink in the park?
+**安托瓦内特：** 那公园里的溜冰场你知道吗？
+
+**Warren:** Yes. I've seen the skating rink on TV.
+**沃伦：** 知道。我在电视上见过那个溜冰场。
+
+**Antoinette:** Okay. What time of year did you go? What season was it?
+**安托瓦内特：** 好。你是一年中的什么时候去的？什么季节？
+
+**Warren:** I've been there in the summer and in fall but not winter.
+**沃伦：** 我夏天和秋天去过，冬天没去过。
+
+**Antoinette:** It's beautiful in any season, I think. I love Central Park.
+**安托瓦内特：** 我觉得每个季节它都很美。我爱中央公园。
+
+**Warren:** Yeah, me too. It was very – it was a memorable experience.
+**沃伦：** 是啊，我也是。那是一次非常——非常难忘的经历。
+
+**Antoinette:** I'm glad to hear that. What other places did you go to?
+**安托瓦内特：** 听你这么说我很高兴。你还去了哪些地方？
+
+**Warren:** Well, when I was older, I went with my friend and we went on top of the Empire State Building.
+**沃伦：** 嗯，我长大了些以后，和朋友一起去了帝国大厦的顶层。
+
+**Antoinette:** Okay. I'm not sure if they allow you to go up there now.
+**安托瓦内特：** 好。我不确定现在还让不让上去了。
+
+**Warren:** That was around 2004 that we went.
+**沃伦：** 我们大概是 2004 年去的。
+
+**Antoinette:** Okay. Were you able to look over the edge?
+**安托瓦内特：** 好。你们能从边缘探身往下看吗？
+
+**Warren:** I don't know if I was looking over the edge. I think it's inside but you're at the top.
+**沃伦：** 我不确定算不算探身往外看。我想是在室内，但人在顶层。
+
+**Antoinette:** Okay. So yeah, things have changed a bit since I was a little girl.
+**安托瓦内特：** 好的。所以，从我小时候到现在，情况有些变化了。
+
+**Warren:** Did it use to be outside that you could go?
+**沃伦：** 以前是可以走到室外的吗？
+
+**Antoinette:** You could go outside. There were these binoculars or I don't know what they're called but you put a little change in and you could see the city.
+**安托瓦内特：** 可以走到室外。那儿有那种望远镜——我也不知道叫什么来着——你投一点零钱进去，就能看整座城市。
+
+**Warren:** Yeah. They had those as well. We could see Central Park and you could even see the Statue of Liberty from there.
+**沃伦：** 对，那儿也有那种望远镜。我们能看到中央公园，甚至从那儿还能看到自由女神像。
+
+**Antoinette:** Oh well, I've been there.
+**安托瓦内特：** 哦，我去过那儿。
+
+**Warren:** Yeah. Actually, I never got to go. Both times I went to New York, we wanted to go to the Statue of Liberty but we didn't have enough time.
+**沃伦：** 是啊。其实我一直没能去成。两次去纽约，我们都想去自由女神像，但时间不够。
+
+**Antoinette:** Oh well, you should plan another trip.
+**安托瓦内特：** 哦，那你该再计划一次旅行。
+
+**Warren:** I'd like to, yeah. Sounds great.
+**沃伦：** 我很想，是啊。听起来很棒。

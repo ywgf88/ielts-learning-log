@@ -100,6 +100,8 @@ materials/
 
 > 硬字幕版**不含字幕轨**（避免和烧录画面叠出两份字幕）；原 MKV、MP3、SRT 全部保留，没有覆盖。硬字幕版视频为 10fps 纯色背景，文件约 3–4 MB/段。
 
+**完全绕开播放器：本地网页播放器** `materials/player.html`（仅本地，不上传）。用 Chrome / Edge 双击打开，选段落就能听音频 + 看同步字幕：内嵌 49 段共 **1871 条**字幕、自动高亮当前句、点列表跳转、0.75–1.5× 倍速、单句循环、一键隐藏字幕做盲听、空格播放/暂停、← → 快退快进 5 秒。字幕数据已内嵌进 HTML，**不联网、不依赖 PotPlayer / VLC 的任何字幕设置**。若 WorkBuddy 预览面板里音频不响，请用系统浏览器直接打开该文件。
+
 **PotPlayer 里软字幕不显示时**，按顺序查：
 
 1. 右键 → **字幕 → 显示字幕**（确保打勾）；再到 字幕 → 选择字幕，选中 `.srt` 或「内嵌字幕 / 第 1 条字幕」。
@@ -120,7 +122,7 @@ materials/
 - `templates/` 日志模板、单词总表 `vocabulary.csv`
 - `reference/resources.md` 49 段材料清单与补充在线资源
 - `reference/ielts-listening.md` 雅思听力题型、评分与常见陷阱
-- `materials/` **仅本地**：音频、双语文字稿、SRT 字幕、带内嵌字幕的 MKV、硬字幕版 MKV、Markdown 阅读版、清单（不上传）
+- `materials/` **仅本地**：音频、双语文字稿、SRT 字幕、带内嵌字幕的 MKV、硬字幕版 MKV、Markdown 阅读版、本地网页播放器 `player.html`、清单（不上传）
 - `scripts/new_log.py` 一键生成当天日志（可选）
 - `scripts/make_readable.py` 从双语稿重新生成 `materials/read/` 的 Markdown 阅读版
 - `scripts/sync_records.sh` 一键把学习记录提交并推送到 GitHub（不碰材料）
